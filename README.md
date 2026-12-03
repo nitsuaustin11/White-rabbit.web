@@ -23,3 +23,8 @@ Works as-is on Netlify or GitHub Pages (all links are relative). Netlify: connec
 
 ## Privacy choices
 No phone, email, health numbers or lab values are published. Add contact details to `resume/index.html` only if wanted.
+
+
+## Updating the site
+
+Module chats update the site through `data/site.json` only. See [CONTRIBUTING.md](CONTRIBUTING.md).

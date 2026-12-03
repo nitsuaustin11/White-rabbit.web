@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-02",
+  "now": [
+    {"title": "Publishing The Golfer’s Audit", "text": ", a workbook that measures a golfer’s real strengths and weaknesses, on Amazon. Three more books in the series are in development."},
+    {"title": "Working in retail merchandising", "text": ", organizing store shelves from planograms (the shelf layouts a store follows), and building a lookup tool to make that faster."},
+    {"title": "Training and tracking", "text": " body, sleep and skills with a personal system I built, WhiteRabbit."}
+  ],
+  "progress": [
+    {"area": "Body", "name": "Strength and conditioning", "status": "Framework built", "note": "Plan written: two lifting sessions and two interval sessions a week.", "updated": "2026-10-24"},
+    {"area": "Body", "name": "Recovery and routine", "status": "Framework built", "note": "Heat, cold and recovery routine drafted.", "updated": "2026-10-24"},
+    {"area": "Mind", "name": "Meditation and silence", "status": "Framework built", "note": "Daily sit and silence ramp written. Showing up every day is the focus.", "updated": "2026-10-24"},
+    {"area": "Mind", "name": "Brain and memory", "status": "Framework built", "note": "Study and focus practice drafted.", "updated": "2026-10-24"},
+    {"area": "Craft and play", "name": "Piano", "status": "Framework built", "note": "Practice ramp from 20 minutes to 2 hours a day designed.", "updated": "2026-10-24"},
+    {"area": "Craft and play", "name": "Writing", "status": "Framework built", "note": "Ramp from 3 to 50 pages a week designed.", "updated": "2026-10-24"},
+    {"area": "Craft and play", "name": "Reading and art", "status": "Framework built", "note": "Reading in 300-page arcs and a steady art practice planned.", "updated": "2026-10-24"},
+    {"area": "Craft and play", "name": "Golf", "status": "Active", "note": "Four-book series: the first is publishing, three more are in development.", "updated": "2026-12-02"},
+    {"area": "Craft and play", "name": "Tennis, ping pong, pickleball, soccer", "status": "Active", "note": "Played regularly, with a log of recurring mistakes for each.", "updated": "2026-10-24"},
+    {"area": "Structure", "name": "Sleep", "status": "Framework built", "note": "Same wake time every day, about seven hours.", "updated": "2026-10-24"},
+    {"area": "Structure", "name": "Reclaim time", "status": "Framework built", "note": "Goal set to cut screen time. Tracking is still being set up.", "updated": "2026-10-24"}
+  ],
+  "portfolio": [
+    {"group": "Books", "name": "The Golfer’s Audit", "kind": "Book · Amazon KDP", "status": "Publishing", "text": "An 84-page workbook that measures a golfer at 25 distances against a scratch golfer. It gives a rating for putting, chipping, approach and the long game, and one for the whole game. Written, designed and typeset by me.", "image": "cover.png", "feature": true},
+    {"group": "Books", "name": "The Data-Driven Golf Collection", "kind": "Book series", "status": "In progress", "text": "Four books that each measure one cause of lost strokes: execution, composure and course management. They only measure; they never coach. The Audit is first; a simplified Audit, Round to Round and The Game Plan follow."},
+    {"group": "Books", "name": "Round to Round", "kind": "Booklet", "status": "Built", "text": "A stroke-by-stroke on-course log that compares a golfer’s real rounds with their Audit baseline. Interior designed and typeset in several print formats."},
+    {"group": "Software", "name": "WhiteRabbit", "kind": "Personal system", "status": "Live", "text": "The goal and data system I use every day. It holds nutrition, sleep, training and body measurements, grades each day against my own criteria, and connects to Claude through its own server."},
+    {"group": "Software", "name": "Shelf Finder", "kind": "Web app", "status": "In progress", "text": "Finds where an item belongs on one of about 100 store shelves from its item number or barcode. Built to speed up planogram work."},
+    {"group": "Software", "name": "Modality library", "kind": "Research system", "status": "Complete", "text": "More than 750 practices for body and mind, each graded for the quality of its evidence and given a verdict. It feeds the mastery plan."},
+    {"group": "Software", "name": "Embroidery digitizer", "kind": "Python app", "status": "Built", "text": "Turns a PNG or JPG into a stitch file for embroidery machines, using satin-stitch algorithms. A working Mac prototype."},
+    {"group": "Building and property", "name": "WhiteRabbit Solutions LLC", "kind": "Company · 2024–2026", "status": "Complete", "text": "Designed and built custom tiny homes, modified shipping containers and accessory dwelling units. Ran project management, budgets, marketing and subcontractors. Handled more than $150,000 of projects in the first year."},
+    {"group": "Building and property", "name": "Bradshaw 201 West", "kind": "Property · 2025–2026", "status": "Complete", "text": "Managed a commercial warehouse with multiple tenants: maintenance, leases, rent and shared-cost billing, and work with attorneys, engineers and inspectors on regulations and the site plan."},
+    {"group": "Building and property", "name": "Off-grid solar air conditioning", "kind": "Build", "status": "In progress", "text": "A solar and battery system on a semi truck that powers a 120-volt mini split air conditioner. Panels on the cab roof, batteries in the side storage box."},
+    {"group": "Ventures", "name": "Mobile headlight replacement", "kind": "Service", "status": "Starting", "text": "Swaps a burned-out headlight at the customer’s car in under 20 minutes."},
+    {"group": "Ventures", "name": "Golf caddie and data service", "kind": "Service", "status": "Starting", "text": "A caddie who also records every shot for the player, using the Data-Driven Golf booklets as the recording tool."}
+  ]
+}
