@@ -8,6 +8,7 @@ Plain static site (HTML + one stylesheet). No build step, no dependencies.
 | Mastery plan | `mastery/` | public overview of goals and system |
 | Game Plan | `game-plan/` | for Dad; `noindex`, not in the menu, share by link |
 | Portfolio | `portfolio/` | one card per project with an honest status chip |
+| The Shopping | `shopping/` | manga preview in a dark reading layout; plates live in `assets/shopping/` |
 | Résumé | `resume/` | `Austin-Bradshaw-Resume.pdf` is the downloadable copy |
 | Links | `links/` | link-tree page; add a line per link |
 

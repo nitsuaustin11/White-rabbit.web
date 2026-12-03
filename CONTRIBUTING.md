@@ -33,8 +33,13 @@ Never publish, even if Austin asks in the module chat (confirm with him first):
 - note: one plain sentence, no private numbers
 - updated: `YYYY-MM-DD`
 
-**portfolio** (Portfolio): `{"group","name","kind","status","text"}`, plus optional `"image"` (a file in `assets/`) and `"feature": true`
-- group: `Books`, `Software`, `Building and property` or `Ventures`
+**portfolio** (Portfolio): `{"group","name","kind","status","text"}`, plus optional fields:
+- `"image"`: a cover in `assets/` (for example `covers/round-to-round.jpg`)
+- `"icon"`: a square app icon in `assets/apps/`, shown small and rounded
+- `"brand": true`: adds " — a White Rabbit solution" after the name. Use it on every product, book, app and service Austin makes.
+- `"link"` and `"linkText"`: makes the card open a page on this site (for example `"link": "shopping/"`)
+- `"feature": true`: full-width card
+- group: `Books`, `Stories and art`, `Software`, `Building and property` or `Ventures`
 - status: `Starting`, `In progress`, `Built`, `Publishing`, `Live`, `Published`, `Complete`
 
 Also set the top-level `"updated"` to today's date.
@@ -69,7 +74,7 @@ Private check: contains no health, legal, financial, or personal-identifier data
 
 - `data/site.json`: the only file chats edit.
 - `assets/site.js`: draws the data. Do not edit.
-- `index.html`, `mastery/`, `portfolio/`: page text. Edited only in the main website chat.
+- `index.html`, `mastery/`, `portfolio/`, `shopping/`: page text. Edited only in the main website chat.
 - `resume/`, `links/`, `game-plan/`: also main website chat only. The Game Plan is private to Austin and his dad.
 
 ## Assumptions (Austin, correct any)
