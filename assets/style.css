@@ -144,11 +144,17 @@ footer .label{font-size:10.5px}
 .note{border-left:3px solid var(--red);padding:2px 0 2px 14px;color:var(--mute);font-size:15px}
 
 @media print{
-  .top,footer,.btns,.noprint{display:none!important}
-  body{font-size:11pt;background:#fff;color:#000}
+  .top,footer,.btns,.noprint,.rule3{display:none!important}
+  body{font-size:10pt;line-height:1.4;background:#fff;color:#000}
   :root{--bg:#fff;--ink:#000;--mute:#444;--line:#bbb;--soft:#fff}
   .wrap{max-width:none;padding:0}
-  section{padding:14px 0;break-inside:avoid}
-  .job{break-inside:avoid;padding:10px 0}
-  .cv-head{padding:0 0 10px}
+  h1{font-size:28pt}
+  h2{font-size:14pt}
+  section{padding:10px 0;border-top:1px solid #bbb}
+  .sec-head{margin-bottom:8px}
+  .cv-head{padding:0 0 8px}
+  .job{break-inside:avoid;padding:7px 0;grid-template-columns:110px 1fr;gap:2px 16px}
+  .job h3{font-size:11pt}
+  ul.dash li{font-size:10pt;margin:2px 0}
+  p,.org{font-size:10pt!important}
 }
