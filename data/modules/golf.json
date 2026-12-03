@@ -1,0 +1,338 @@
+{
+ "updated": "2026-12-02",
+ "eyebrow": "Mastery · Craft and play · Sports",
+ "title": "Golf",
+ "status": "Active",
+ "lede": "Where my game actually stands, measured from every round I track, and the plan I am following to get better.",
+ "sections": [
+  {
+   "type": "terms",
+   "title": "Three words first",
+   "items": [
+    {
+     "name": "Par",
+     "text": "The number of strokes a good player is expected to need on a hole, usually 3, 4 or 5. A full course is about 72."
+    },
+    {
+     "name": "Strokes over par",
+     "text": "The swings I took beyond par. Penalty strokes are counted separately."
+    },
+    {
+     "name": "Penalty strokes",
+     "text": "Strokes added for a lost ball, a ball out of bounds (re-hit from the same spot, 2 strokes) or a ball dropped from water or an unplayable spot (1 stroke)."
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "title": "Where it stands",
+   "intro": "Counted from the rounds logged in my practice app, Oct 28 to Nov 22. Rounds of 9 or 14 holes are scaled to 18 so they compare.",
+   "items": [
+    {
+     "value": "12",
+     "label": "Rounds tracked",
+     "note": "163 holes on 9 courses"
+    },
+    {
+     "value": "16",
+     "label": "Strokes over par per 18",
+     "note": "Last six rounds. Down from 23 in the first six."
+    },
+    {
+     "value": "18",
+     "label": "Penalty strokes per 18",
+     "note": "Last six rounds. Up from 15. The biggest leak, mostly off the tee."
+    },
+    {
+     "value": "80",
+     "label": "Best round",
+     "note": "8 over par at Coral Canyon, Nov 21, with an eagle (2 under par) on the 5th."
+    }
+   ]
+  },
+  {
+   "type": "chart",
+   "title": "Round by round",
+   "intro": "Both lines are per 18 holes. Lower is better. The swing is improving; the penalties are not, yet.",
+   "unit": "Strokes per 18 holes",
+   "series": [
+    {
+     "key": "over",
+     "name": "Strokes over par"
+    },
+    {
+     "key": "pen",
+     "name": "Penalty strokes"
+    }
+   ],
+   "rows": [
+    {
+     "x": "Oct 28",
+     "label": "Glenmoor, front 9",
+     "over": 16.0,
+     "pen": 10.0
+    },
+    {
+     "x": "Oct 31",
+     "label": "The Ranches, front 9",
+     "over": 28.0,
+     "pen": 34.0
+    },
+    {
+     "x": "Nov 4",
+     "label": "Fox Hollow, front 9",
+     "over": 28.0,
+     "pen": 14.0
+    },
+    {
+     "x": "Nov 5",
+     "label": "Davis Park, 14 holes",
+     "over": 23.1,
+     "pen": 5.1
+    },
+    {
+     "x": "Nov 7",
+     "label": "Fox Hollow, 18 holes",
+     "over": 17.0,
+     "pen": 13.0
+    },
+    {
+     "x": "Nov 9",
+     "label": "Sleepy Ridge, front 9",
+     "over": 30.0,
+     "pen": 18.0
+    },
+    {
+     "x": "Nov 10",
+     "label": "Sleepy Ridge, 14 holes",
+     "over": 21.9,
+     "pen": 20.6
+    },
+    {
+     "x": "Nov 16",
+     "label": "Davis Park, 18 holes",
+     "over": 23.0,
+     "pen": 14.0
+    },
+    {
+     "x": "Nov 19",
+     "label": "Sunbrook, 18 holes",
+     "over": 18.0,
+     "pen": 20.0
+    },
+    {
+     "x": "Nov 20",
+     "label": "Green Spring, front 9",
+     "over": 12.0,
+     "pen": 12.0
+    },
+    {
+     "x": "Nov 21",
+     "label": "Coral Canyon, 18 holes",
+     "over": 8.0,
+     "pen": 20.0
+    },
+    {
+     "x": "Nov 22",
+     "label": "Green Spring, 18 holes",
+     "over": 13.0,
+     "pen": 19.0
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Every round",
+   "columns": [
+    "Date",
+    "Course",
+    "Holes",
+    "Score",
+    "Par",
+    "Penalties",
+    "True score"
+   ],
+   "rows": [
+    [
+     "Oct 28",
+     "Glenmoor",
+     "front 9",
+     44,
+     36,
+     5,
+     49
+    ],
+    [
+     "Oct 31",
+     "The Ranches",
+     "front 9",
+     50,
+     36,
+     17,
+     67
+    ],
+    [
+     "Nov 4",
+     "Fox Hollow",
+     "front 9",
+     50,
+     36,
+     7,
+     57
+    ],
+    [
+     "Nov 5",
+     "Davis Park",
+     "14 holes",
+     74,
+     56,
+     4,
+     78
+    ],
+    [
+     "Nov 7",
+     "Fox Hollow",
+     "18 holes",
+     89,
+     72,
+     13,
+     102
+    ],
+    [
+     "Nov 9",
+     "Sleepy Ridge",
+     "front 9",
+     51,
+     36,
+     9,
+     60
+    ],
+    [
+     "Nov 10",
+     "Sleepy Ridge",
+     "14 holes",
+     72,
+     55,
+     16,
+     88
+    ],
+    [
+     "Nov 16",
+     "Davis Park",
+     "18 holes",
+     94,
+     71,
+     14,
+     108
+    ],
+    [
+     "Nov 19",
+     "Sunbrook",
+     "18 holes",
+     90,
+     72,
+     20,
+     110
+    ],
+    [
+     "Nov 20",
+     "Green Spring",
+     "front 9",
+     42,
+     36,
+     6,
+     48
+    ],
+    [
+     "Nov 21",
+     "Coral Canyon",
+     "18 holes",
+     80,
+     72,
+     20,
+     100
+    ],
+    [
+     "Nov 22",
+     "Green Spring",
+     "18 holes",
+     85,
+     72,
+     19,
+     104
+    ]
+   ],
+   "note": "Score is swings only. True score is score plus penalty strokes."
+  },
+  {
+   "type": "bars",
+   "title": "How my holes finish",
+   "intro": "Swings only, all 163 holes.",
+   "items": [
+    {
+     "label": "Par or better",
+     "value": 29
+    },
+    {
+     "label": "Bogey (1 over)",
+     "value": 42
+    },
+    {
+     "label": "Double bogey (2 over)",
+     "value": 19
+    },
+    {
+     "label": "Triple or worse",
+     "value": 10
+    }
+   ],
+   "unit": "%"
+  },
+  {
+   "type": "list",
+   "title": "What the numbers say",
+   "items": [
+    {
+     "name": "Par 5s are my best holes",
+     "text": "About 0.7 over par each, against about 1.1 to 1.2 on par 3s and par 4s. Longer holes forgive a bad tee shot."
+    },
+    {
+     "name": "The driver costs the most",
+     "text": "Nearly 4 in 10 holes carry a penalty. By my own count, about 9 of every 10 out-of-bounds penalties come off the tee."
+    },
+    {
+     "name": "Short putts are solid; long putts and short chips are not",
+     "text": "In putting drills I holed 22 of 40 from 5 feet, and from 8 feet every miss finished within 3 feet. On the course, putts from 12 to 30 feet and chips under 20 yards cost the most extra strokes."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "The game plan",
+   "intro": "Four parts, in priority order. Each says what I do and why.",
+   "items": [
+    {
+     "title": "Take the big numbers off the card",
+     "text": "Penalties cost me more than any part of my swing. Off the tee I hit the club I keep in play most, aim at the widest safe area, take the one-shot way out of trouble, and tag every penalty with its cause so I can see which ones repeat."
+    },
+    {
+     "title": "Swing calm, at about half power",
+     "text": "Past about 120 yards, adding effort for distance makes my contact inconsistent. A calm 8 iron with clean contact went 138 yards when I expected 90. I practice under-swinging, with only 2 or 3 setup cues per session, and each cue needs a sensation I can feel."
+    },
+    {
+     "title": "Sharpen the short game",
+     "text": "Most of my wasted strokes are inside 100 yards. Weekly: 10 balls from 20 feet to a 3-foot circle, every putt inside 4 feet made, and one reliable chip motion for the short chips."
+    },
+    {
+     "title": "Measure, don’t guess",
+     "text": "I take The Golfer’s Audit for a rating at 25 distances, log rounds stroke by stroke with Round to Round and my practice app, and retest in about six months. The numbers decide what I practice next."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "How I learn",
+   "text": "I learn golf by testing things myself, one change at a time, and letting the ball flight and the scorecard tell me what works. I keep a list of setup and mindset cues, a list of questions for a coach, and a log of every round."
+  }
+ ]
+}

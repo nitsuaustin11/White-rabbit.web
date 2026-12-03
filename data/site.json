@@ -1,41 +1,239 @@
 {
-  "updated": "2026-12-02",
-  "now": [
-    {"title": "Publishing The Golfer’s Audit", "text": ", a workbook that measures a golfer’s real strengths and weaknesses, on Amazon. Three more books in the series are in development."},
-    {"title": "Working in retail merchandising", "text": ", organizing store shelves from planograms (the shelf layouts a store follows), and building a lookup tool to make that faster."},
-    {"title": "Training and tracking", "text": " body, sleep and skills with Log, a self-data app I built."}
-  ],
-  "progress": [
-    {"area": "Body", "name": "Strength and conditioning", "status": "Framework built", "note": "Plan written: two lifting sessions and two interval sessions a week.", "updated": "2026-10-24"},
-    {"area": "Body", "name": "Recovery and routine", "status": "Framework built", "note": "Heat, cold and recovery routine drafted.", "updated": "2026-10-24"},
-    {"area": "Mind", "name": "Meditation and silence", "status": "Framework built", "note": "Daily sit and silence ramp written. Showing up every day is the focus.", "updated": "2026-10-24"},
-    {"area": "Mind", "name": "Brain and memory", "status": "Framework built", "note": "Study and focus practice drafted.", "updated": "2026-10-24"},
-    {"area": "Craft and play", "name": "Piano", "status": "Framework built", "note": "Practice ramp from 20 minutes to 2 hours a day designed.", "updated": "2026-10-24"},
-    {"area": "Craft and play", "name": "Writing", "status": "Framework built", "note": "Ramp from 3 to 50 pages a week designed.", "updated": "2026-10-24"},
-    {"area": "Craft and play", "name": "Reading and art", "status": "Framework built", "note": "Reading in 300-page arcs and a steady art practice planned.", "updated": "2026-10-24"},
-    {"area": "Craft and play", "name": "Golf", "status": "Active", "note": "Four-book series: the first is publishing, three more are in development.", "updated": "2026-12-02"},
-    {"area": "Craft and play", "name": "Tennis, ping pong, pickleball, soccer", "status": "Active", "note": "Played regularly, with a log of recurring mistakes for each.", "updated": "2026-10-24"},
-    {"area": "Structure", "name": "Sleep", "status": "Framework built", "note": "Same wake time every day, about seven hours.", "updated": "2026-10-24"},
-    {"area": "Structure", "name": "Reclaim time", "status": "Framework built", "note": "Goal set to cut screen time. Tracking is still being set up.", "updated": "2026-10-24"}
-  ],
-  "portfolio": [
-    {"group": "Books", "name": "The White Rabbit’s Advice", "brand": true, "kind": "Book · Self-actualization", "status": "In progress", "text": "My book on self-actualization: the lifelong work of becoming your best self. It covers how to take advice, the five formalities of self-actualization (self-realization, self-control, independence, well-being and creation), perspectives on happiness and learning, and a 23-day meditation course. Every piece of advice in it comes with an action you can follow.", "image": "covers/the-white-rabbits-advice.jpg", "feature": true},
-    {"group": "Books", "name": "The Golfer’s Audit", "brand": true, "kind": "Book · Amazon KDP", "status": "Publishing", "text": "An 84-page workbook that measures a golfer at 25 distances against a scratch golfer. It gives a rating for putting, chipping, approach and the long game, and one for the whole game. Written, designed and typeset by me.", "image": "cover.png", "feature": true},
-    {"group": "Books", "name": "Round to Round", "brand": true, "kind": "Booklet", "status": "Built", "text": "The on-course companion to The Golfer’s Audit. A stroke-by-stroke log that compares a golfer’s real rounds with their Audit baseline. Interior designed and typeset in several print formats.", "image": "covers/round-to-round.jpg", "feature": true},
-    {"group": "Books", "name": "The Data-Driven Golf Collection", "brand": true, "kind": "Book series", "status": "In progress", "text": "Four books that each measure one cause of lost strokes: execution, composure and course management. They only measure; they never coach. The Audit is first; a simplified Audit, Round to Round and The Game Plan follow."},
-    {"group": "Stories and art", "name": "The Shopping", "brand": true, "kind": "Manga · Story and illustration", "status": "In progress", "text": "A manga I am writing and drawing. In a city stacked three floors high by class, a stone doorway stands at the center of the market. Going through it is called going shopping, and almost no one comes back. Then a boy walks in after a soccer ball.", "image": "shopping/thumb.jpg", "feature": true, "link": "shopping/", "linkText": "Read the preview"},
-    {"group": "Software", "name": "Log", "brand": true, "kind": "App · Self-data tracking", "status": "Live", "text": "Tracks any kind of data about yourself over time, sets goals and daily tasks, and shows whether what you do each day lines up with who you are trying to become. Built for the pursuit of self-actualization. I use it every day, and it connects to Claude through its own server.", "icon": "apps/log.png"},
-    {"group": "Software", "name": "Master Counter", "brand": true, "kind": "App · Blackjack training", "status": "In progress", "text": "A card-counting trainer with simulated blackjack. Card counting means tracking which cards have been dealt to know when the remaining deck favors the player. Deal hands, keep the count and practice the decisions until counting is automatic.", "icon": "apps/master-counter.png"},
-    {"group": "Software", "name": "Love", "brand": true, "kind": "App · Relationships", "status": "In progress", "text": "A relationship app that pairs a personality assessment with an AI guide. Each partner learns how they and the other person think, and the guide helps them talk through conflict and understand each other.", "icon": "apps/love.png"},
-    {"group": "Software", "name": "Shelf Finder", "brand": true, "kind": "Web app", "status": "In progress", "text": "Finds where an item belongs on one of about 100 store shelves from its item number or barcode. Built to speed up planogram work."},
-    {"group": "Software", "name": "Modality library", "brand": true, "kind": "Research system", "status": "Complete", "text": "More than 750 practices for body and mind, each graded for the quality of its evidence and given a verdict. It feeds the mastery plan."},
-    {"group": "Software", "name": "Embroidery digitizer", "brand": true, "kind": "Python app", "status": "Built", "text": "Turns a PNG or JPG into a stitch file for embroidery machines, using satin-stitch algorithms. A working Mac prototype."},
-    {"group": "Building and property", "name": "White Rabbit Living", "kind": "Service · since 2024", "status": "Live", "text": "Mobile and custom tiny homes and accessory dwelling units (ADUs: small second homes on the same lot as a main house). Better living, made small. I handle design, budgets, project management and subcontractors, with more than $150,000 of projects in the first year."},
-    {"group": "Building and property", "name": "Off-grid power systems", "brand": true, "kind": "Service", "status": "Starting", "text": "Custom standalone solar and battery systems, designed and installed for trailers, semi trucks, ADUs, sheds and anything else without a grid connection. The first build runs a 120-volt mini split air conditioner on a semi truck."},
-    {"group": "Building and property", "name": "Bradshaw 201 West", "kind": "Property · 2025–2026", "status": "Complete", "text": "Managed a commercial warehouse with multiple tenants: maintenance, leases, rent and shared-cost billing, and work with attorneys, engineers and inspectors on regulations and the site plan."},
-    {"group": "Ventures", "name": "Chibi Galaxy", "brand": true, "kind": "Live streaming", "status": "In progress", "text": "A mini streaming project that turns TikTok live streams into a game the audience plays along with."},
-    {"group": "Ventures", "name": "Custom Pokémon cards", "brand": true, "kind": "Custom cards", "status": "Starting", "text": "Custom cards for couples, friends, gifts or any occasion. Original cards are repurposed and professionally printed so each one looks and feels real, with a custom illustration of the person or moment."},
-    {"group": "Ventures", "name": "Mobile headlight replacement", "brand": true, "kind": "Service", "status": "Starting", "text": "Swaps a burned-out headlight at the customer’s car in under 20 minutes."},
-    {"group": "Ventures", "name": "Golf caddie and data service", "brand": true, "kind": "Service", "status": "Starting", "text": "A caddie who also records every shot for the player, using the Data-Driven Golf booklets as the recording tool."}
-  ]
+ "updated": "2026-12-02",
+ "now": [
+  {
+   "title": "Published two golf books",
+   "text": ", The Golfer’s Audit and Round to Round, on Amazon. They are the first half of The Data-Driven Golf Collection; two more are in development."
+  },
+  {
+   "title": "Working in retail merchandising",
+   "text": ", organizing store shelves from planograms (the shelf layouts a store follows), and building a lookup tool to make that faster."
+  },
+  {
+   "title": "Training and tracking",
+   "text": " body, sleep and skills with Log, a self-data app I built."
+  }
+ ],
+ "progress": [
+  {
+   "area": "Body",
+   "name": "Strength and conditioning",
+   "status": "Framework built",
+   "note": "Plan written: two lifting sessions and two interval sessions a week.",
+   "updated": "2026-10-24"
+  },
+  {
+   "area": "Body",
+   "name": "Recovery and routine",
+   "status": "Framework built",
+   "note": "Heat, cold and recovery routine drafted.",
+   "updated": "2026-10-24"
+  },
+  {
+   "area": "Mind",
+   "name": "Meditation and silence",
+   "status": "Framework built",
+   "note": "Daily sit and silence ramp written. Showing up every day is the focus.",
+   "updated": "2026-10-24"
+  },
+  {
+   "area": "Mind",
+   "name": "Brain and memory",
+   "status": "Framework built",
+   "note": "Study and focus practice drafted.",
+   "updated": "2026-10-24"
+  },
+  {
+   "area": "Craft and play",
+   "name": "Piano",
+   "status": "Framework built",
+   "note": "Practice ramp from 20 minutes to 2 hours a day designed.",
+   "updated": "2026-10-24"
+  },
+  {
+   "area": "Craft and play",
+   "name": "Writing",
+   "status": "Framework built",
+   "note": "Ramp from 3 to 50 pages a week designed.",
+   "updated": "2026-10-24"
+  },
+  {
+   "area": "Craft and play",
+   "name": "Reading and art",
+   "status": "Framework built",
+   "note": "Reading in 300-page arcs and a steady art practice planned.",
+   "updated": "2026-10-24"
+  },
+  {
+   "area": "Craft and play",
+   "name": "Golf",
+   "status": "Active",
+   "note": "Twelve rounds tracked since late October. The golf page shows the numbers and the plan.",
+   "updated": "2026-12-02",
+   "link": "mastery/golf/",
+   "linkText": "Open"
+  },
+  {
+   "area": "Craft and play",
+   "name": "Tennis, ping pong, pickleball, soccer",
+   "status": "Active",
+   "note": "Played regularly, with a log of recurring mistakes for each.",
+   "updated": "2026-10-24"
+  },
+  {
+   "area": "Structure",
+   "name": "Sleep",
+   "status": "Framework built",
+   "note": "Same wake time every day, about seven hours.",
+   "updated": "2026-10-24"
+  },
+  {
+   "area": "Structure",
+   "name": "Reclaim time",
+   "status": "Framework built",
+   "note": "Goal set to cut screen time. Tracking is still being set up.",
+   "updated": "2026-10-24"
+  }
+ ],
+ "portfolio": [
+  {
+   "group": "Books",
+   "name": "The White Rabbit’s Advice",
+   "brand": true,
+   "kind": "Book · Self-actualization",
+   "status": "In progress",
+   "text": "My book on self-actualization: the lifelong work of becoming your best self. It covers how to take advice, the five formalities of self-actualization (self-realization, self-control, independence, well-being and creation), perspectives on happiness and learning, and a 23-day meditation course. Every piece of advice in it comes with an action you can follow.",
+   "image": "covers/the-white-rabbits-advice.jpg",
+   "feature": true
+  },
+  {
+   "group": "Books",
+   "name": "The Data-Driven Golf Collection",
+   "brand": true,
+   "kind": "Book series · 4 books",
+   "text": "Four books, one system. A golfer loses strokes in three ways: execution (the shot itself), composure (handling pressure) and course management (the decisions). Each book measures one of them against a scratch golfer, a player who usually shoots par. They only measure; they never coach. Written, designed and typeset by me.",
+   "books": [
+    {
+     "name": "The Golfer’s Audit",
+     "image": "cover.png",
+     "status": "Published",
+     "text": "Measures 25 distances, 100 balls each, and gives one rating for each and for the whole game."
+    },
+    {
+     "name": "Round to Round",
+     "image": "covers/round-to-round.jpg",
+     "status": "Published",
+     "text": "The on-course companion. Logs every stroke of a real round and compares it with the Audit."
+    },
+    {
+     "name": "The Golfer’s Audit: Simplified",
+     "image": "covers/golfers-audit-simplified.jpg",
+     "status": "In progress",
+     "text": "A shorter Audit for a fast read on where the strokes go."
+    },
+    {
+     "name": "The Game Plan",
+     "image": "covers/the-game-plan.jpg",
+     "status": "In progress",
+     "text": "Measures course management: how much your decisions save or cost."
+    }
+   ]
+  },
+  {
+   "group": "Stories and art",
+   "name": "The Shopping",
+   "kind": "Manga · Writing and illustration",
+   "status": "In progress",
+   "text": "A story I am writing and illustrating. In a city stacked three floors high by class, a stone doorway stands at the center of the market. Going through it is called going shopping, and almost no one comes back. Then a boy walks in after a soccer ball.",
+   "image": "shopping/thumb.jpg",
+   "feature": true,
+   "link": "shopping/",
+   "linkText": "Read the first chapter"
+  },
+  {
+   "group": "Software",
+   "name": "Log",
+   "brand": true,
+   "kind": "App · Self-data tracking",
+   "status": "Live",
+   "text": "Tracks any kind of data about yourself over time, sets goals and daily tasks, and shows whether what you do each day lines up with who you are trying to become. Built for the pursuit of self-actualization. I use it every day, and it connects to Claude through its own server.",
+   "icon": "apps/log.png"
+  },
+  {
+   "group": "Software",
+   "name": "Master Counter",
+   "brand": true,
+   "kind": "App · Blackjack training",
+   "status": "Live",
+   "text": "A card-counting trainer with simulated blackjack. Card counting means tracking which cards have been dealt to know when the remaining deck favors the player. Deal hands, keep the count and practice the decisions until counting is automatic.",
+   "icon": "apps/master-counter.png",
+   "link": "https://apps.apple.com/us/app/master-counter/id6759072282",
+   "linkText": "Download on the App Store"
+  },
+  {
+   "group": "Software",
+   "name": "Love Connection",
+   "kind": "App · Relationships",
+   "status": "In progress",
+   "text": "A relationship app that pairs a personality assessment with an AI guide. Each partner learns how they and the other person think, and the guide helps them talk through conflict and understand each other.",
+   "icon": "apps/love.png"
+  },
+  {
+   "group": "Software",
+   "name": "Shelf Finder",
+   "kind": "Web app",
+   "status": "In progress",
+   "text": "Finds where an item belongs on one of about 100 store shelves from its item number or barcode. Built to speed up planogram work."
+  },
+  {
+   "group": "Software",
+   "name": "Modality library",
+   "brand": true,
+   "kind": "Research system",
+   "status": "Complete",
+   "text": "More than 750 practices for body and mind, each graded for the quality of its evidence and given a verdict. It feeds the mastery plan."
+  },
+  {
+   "group": "Building and property",
+   "name": "White Rabbit Living",
+   "kind": "Available service",
+   "text": "Mobile and custom tiny homes and accessory dwelling units (ADUs: small second homes on the same lot as a main house). Better living, made small. I handle design, budgets, project management and subcontractors, with more than $150,000 of projects in the first year."
+  },
+  {
+   "group": "Building and property",
+   "name": "Off-grid power systems",
+   "kind": "Available service",
+   "text": "Custom standalone solar and battery systems, designed and installed for trailers, semi trucks, ADUs, sheds and anything else without a grid connection. The first build runs a 120-volt mini split air conditioner on a semi truck."
+  },
+  {
+   "group": "Building and property",
+   "name": "Bradshaw 201 West",
+   "kind": "Property · 2025–2026",
+   "text": "Managed a commercial warehouse with multiple tenants: maintenance, leases, rent and shared-cost billing, and work with attorneys, engineers and inspectors on regulations and the site plan."
+  },
+  {
+   "group": "Ventures",
+   "name": "Chibi Galaxy",
+   "kind": "Live streaming",
+   "text": "A mini streaming project that turns TikTok live streams into a game the audience plays along with."
+  },
+  {
+   "group": "Ventures",
+   "name": "Custom Pokémon cards",
+   "kind": "Custom cards",
+   "text": "Custom cards for couples, friends, gifts or any occasion. Original cards are repurposed and professionally printed so each one looks and feels real, with a custom illustration of the person or moment."
+  },
+  {
+   "group": "Ventures",
+   "name": "Mobile headlight replacement",
+   "kind": "Service",
+   "text": "Swaps a burned-out headlight at the customer’s car in under 20 minutes."
+  },
+  {
+   "group": "Ventures",
+   "name": "Golf caddie and data service",
+   "kind": "Service",
+   "text": "A caddie who also records every shot for the player, using the Data-Driven Golf booklets as the recording tool."
+  }
+ ]
 }
