@@ -49,20 +49,33 @@
     });
   }
 
+  /* Optional card fields: image (cover), icon (app icon), brand (adds the
+     "a White Rabbit solution" tagline), link + linkText (opens a page on this site). */
   function card(p) {
-    var c = el('div', p.feature ? 'proj feature' : 'proj');
+    var c = el(p.link ? 'a' : 'div', (p.feature ? 'proj feature' : 'proj') + (p.link ? ' linked' : ''));
+    if (p.link) c.href = new URL('../' + p.link, script.src).href;
     if (p.image) {
       var img = el('img');
       img.src = new URL('../assets/' + p.image, script.src).href;
       img.alt = p.name + ' cover';
+      img.onload = function () { if (img.naturalWidth > img.naturalHeight) img.classList.add('wide'); };
       c.appendChild(img);
     }
     var inner = el('div');
     var top = el('div', 'top2');
     top.appendChild(el('span', 'label', p.kind));
     top.appendChild(chip(p.status));
+    inner.appendChild(top);
+    if (p.icon) {
+      var ic = el('img', 'icon');
+      ic.src = new URL('../assets/' + p.icon, script.src).href;
+      ic.alt = p.name + ' app icon';
+      inner.appendChild(ic);
+    }
     var h = el('h3', null, p.name); h.style.margin = '6px 0';
-    inner.appendChild(top); inner.appendChild(h); inner.appendChild(el('p', null, p.text));
+    if (p.brand) { h.appendChild(document.createTextNode(' ')); h.appendChild(el('span', 'by', '— a White Rabbit solution')); }
+    inner.appendChild(h); inner.appendChild(el('p', null, p.text));
+    if (p.link) inner.appendChild(el('span', 'more', (p.linkText || 'Open') + ' →'));
     c.appendChild(inner);
     return c;
   }
