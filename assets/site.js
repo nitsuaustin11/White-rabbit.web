@@ -14,6 +14,12 @@
     return e;
   }
   function chip(status) { return el('span', chipClass[status] || 'chip', status); }
+  function asset(path) { return new URL('../assets/' + path, script.src).href; }
+  /* Internal links are relative to the site root ("mastery/golf/"); external ones start with http. */
+  function setLink(a, link) {
+    if (/^https?:/.test(link)) { a.href = link; a.target = '_blank'; a.rel = 'noopener'; }
+    else a.href = new URL('../' + link, script.src).href;
+  }
 
   function renderNow(box, d) {
     d.now.forEach(function (n) {
@@ -24,6 +30,7 @@
     });
   }
 
+  /* Optional "link" on a progress item turns it into a button to that item's own page. */
   function renderProgress(box, d) {
     var order = ['Body', 'Mind', 'Craft and play', 'Structure'];
     order.forEach(function (area, i) {
@@ -35,11 +42,14 @@
       head.appendChild(el('h3', null, area));
       var body = el('div');
       items.forEach(function (p) {
-        var g = el('div', 'goal');
-        var top = el('div', null);
-        top.style.cssText = 'display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap';
+        var g = el(p.link ? 'a' : 'div', p.link ? 'goal linked' : 'goal');
+        if (p.link) setLink(g, p.link);
+        var top = el('div', 'goal-top');
         top.appendChild(el('b', null, p.name));
-        top.appendChild(chip(p.status));
+        var right = el('span', 'goal-right');
+        right.appendChild(chip(p.status));
+        if (p.link) right.appendChild(el('span', 'more', (p.linkText || 'Open') + ' →'));
+        top.appendChild(right);
         g.appendChild(top);
         g.appendChild(el('span', null, p.note));
         body.appendChild(g);
@@ -49,14 +59,31 @@
     });
   }
 
+  /* A row of covers inside a series card: books = [{name, image, status, text}]. */
+  function shelf(books) {
+    var s = el('div', 'shelf');
+    books.forEach(function (b) {
+      var item = el('div', 'book');
+      if (b.image) { var im = el('img'); im.src = asset(b.image); im.alt = b.name + ' cover'; im.loading = 'lazy'; item.appendChild(im); }
+      var t = el('div', 'book-top');
+      t.appendChild(el('b', null, b.name));
+      if (b.status) t.appendChild(chip(b.status));
+      item.appendChild(t);
+      if (b.text) item.appendChild(el('span', null, b.text));
+      s.appendChild(item);
+    });
+    return s;
+  }
+
   /* Optional card fields: image (cover), icon (app icon), brand (adds the
-     "a White Rabbit solution" tagline), link + linkText (opens a page on this site). */
+     "a White Rabbit solution" tagline), link + linkText (opens a page here or an
+     outside link), books (a shelf of covers for a series), status (leave out for none). */
   function card(p) {
-    var c = el(p.link ? 'a' : 'div', (p.feature ? 'proj feature' : 'proj') + (p.link ? ' linked' : ''));
-    if (p.link) c.href = new URL('../' + p.link, script.src).href;
+    var c = el(p.link ? 'a' : 'div', (p.feature ? 'proj feature' : 'proj') + (p.link ? ' linked' : '') + (p.books ? ' series' : ''));
+    if (p.link) setLink(c, p.link);
     if (p.image) {
       var img = el('img');
-      img.src = new URL('../assets/' + p.image, script.src).href;
+      img.src = asset(p.image);
       img.alt = p.name + ' cover';
       img.onload = function () { if (img.naturalWidth > img.naturalHeight) img.classList.add('wide'); };
       c.appendChild(img);
@@ -64,17 +91,18 @@
     var inner = el('div');
     var top = el('div', 'top2');
     top.appendChild(el('span', 'label', p.kind));
-    top.appendChild(chip(p.status));
+    if (p.status) top.appendChild(chip(p.status));
     inner.appendChild(top);
     if (p.icon) {
       var ic = el('img', 'icon');
-      ic.src = new URL('../assets/' + p.icon, script.src).href;
+      ic.src = asset(p.icon);
       ic.alt = p.name + ' app icon';
       inner.appendChild(ic);
     }
     var h = el('h3', null, p.name); h.style.margin = '6px 0';
     if (p.brand) { h.appendChild(document.createTextNode(' ')); h.appendChild(el('span', 'by', '— a White Rabbit solution')); }
     inner.appendChild(h); inner.appendChild(el('p', null, p.text));
+    if (p.books) inner.appendChild(shelf(p.books));
     if (p.link) inner.appendChild(el('span', 'more', (p.linkText || 'Open') + ' →'));
     c.appendChild(inner);
     return c;

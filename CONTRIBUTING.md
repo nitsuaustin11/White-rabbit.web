@@ -4,7 +4,7 @@ For every Mastery module chat (golf, piano, sleep, strength, and so on). This si
 
 ## The rule
 
-A chat may change **only `data/site.json`**. The pages read that file and draw themselves. Austin approves every change before it goes live.
+A chat may change **only `data/site.json`**, plus its own page file in `data/modules/` if its item has a page (for example the golf chat may edit `data/modules/golf.json`). The pages read those files and draw themselves. Austin approves every change before it goes live.
 
 ## What may go on the site
 
@@ -23,7 +23,7 @@ Never publish, even if Austin asks in the module chat (confirm with him first):
 
 ## File shape
 
-`data/site.json` has three lists.
+`data/site.json` has three lists. Mastery item pages have their own files (see "Item pages" below).
 
 **now** (Home, "Right now"): `{"title": "bold lead", "text": " rest of the sentence"}`. Keep to 3 entries.
 
@@ -32,17 +32,34 @@ Never publish, even if Austin asks in the module chat (confirm with him first):
 - status: `Framework built`, `Active`, `Paused`
 - note: one plain sentence, no private numbers
 - updated: `YYYY-MM-DD`
+- optional `"link"` and `"linkText"`: turns the item into a button to its own page (for example `"link": "mastery/golf/"`)
 
 **portfolio** (Portfolio): `{"group","name","kind","status","text"}`, plus optional fields:
 - `"image"`: a cover in `assets/` (for example `covers/round-to-round.jpg`)
 - `"icon"`: a square app icon in `assets/apps/`, shown small and rounded
-- `"brand": true`: adds " — a White Rabbit solution" after the name. Use it on every product, book, app and service Austin makes.
-- `"link"` and `"linkText"`: makes the card open a page on this site (for example `"link": "shopping/"`)
+- `"brand": true`: adds " — a White Rabbit solution" after the name. Use it on products that solve a problem (books, Log, Master Counter, the modality library). Not on The Shopping (entertainment), Love Connection, Shelf Finder, or anything in Building and property or Ventures.
+- `"link"` and `"linkText"`: makes the card open a page on this site (for example `"link": "shopping/"`) or an outside address starting with `https://` (opens in a new tab, for example an App Store listing)
+- `"books"`: a shelf of covers inside one series card, each `{"name","image","status","text"}`
+- `"status"` is optional. Leave it out where a status does not apply (Building and property, Ventures).
 - `"feature": true`: full-width card
 - group: `Books`, `Stories and art`, `Software`, `Building and property` or `Ventures`
 - status: `Starting`, `In progress`, `Built`, `Publishing`, `Live`, `Published`, `Complete`
 
 Also set the top-level `"updated"` to today's date.
+
+## Item pages
+
+A mastery item can have its own page at `mastery/<item>/`, drawn by `assets/module.js` from `data/modules/<item>.json`. Golf is the first (`mastery/golf/`). The file holds `updated`, `eyebrow`, `title`, `status`, `lede` and a list of `sections`. Each section has a `type` and a `title`, plus:
+- `terms`: `items` of `{"name","text"}` (define words a stranger would not know)
+- `stats`: `items` of `{"value","label","note"}`
+- `chart`: `unit`, `series` of `{"key","name"}` (at most 2, same unit), `rows` of `{"x","label", <key>: number}`
+- `table`: `columns`, `rows` (lists), optional `note`
+- `bars`: `items` of `{"label","value"}`, optional `unit`
+- `list`: `items` of `{"name","text"}`
+- `steps`: `items` of `{"title","text"}`
+- `text`: `text`
+
+Numbers come from Austin's own logs, summarized, never copied raw. New item page: copy `mastery/golf/` to `mastery/<item>/`, change `data-module`, add `data/modules/<item>.json`, and set `"link"` on the item in `data/site.json`. That part happens in the main website chat.
 
 ## How to send an update
 
@@ -72,8 +89,8 @@ Private check: contains no health, legal, financial, or personal-identifier data
 
 ## File map
 
-- `data/site.json`: the only file chats edit.
-- `assets/site.js`: draws the data. Do not edit.
+- `data/site.json`: the main file chats edit. `data/modules/<item>.json`: an item page, edited by that item's chat.
+- `assets/site.js` and `assets/module.js`: draw the data. Do not edit.
 - `index.html`, `mastery/`, `portfolio/`, `shopping/`: page text. Edited only in the main website chat.
 - `resume/`, `links/`, `game-plan/`: also main website chat only. The Game Plan is private to Austin and his dad.
 
