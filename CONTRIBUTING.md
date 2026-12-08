@@ -91,7 +91,7 @@ Private check: contains no health, legal, financial, or personal-identifier data
 
 - `data/site.json`: the main file chats edit. `data/modules/<item>.json`: an item page, edited by that item's chat.
 - `assets/site.js` and `assets/module.js`: draw the data. Do not edit.
-- `index.html`, `mastery/`, `portfolio/`, `shopping/`: page text. Edited only in the main website chat.
+- `index.html`, `mastery/`, `portfolio/`, `shopping/`, `tiny-house/`: page text. Edited only in the main website chat.
 - `resume/`, `links/`, `game-plan/`: also main website chat only. The Game Plan is private to Austin and his dad.
 
 ## Assumptions (Austin, correct any)

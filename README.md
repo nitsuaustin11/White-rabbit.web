@@ -9,6 +9,7 @@ Plain static site (HTML + one stylesheet). No build step, no dependencies.
 | Game Plan | `game-plan/` | for Dad; `noindex`, not in the menu, share by link |
 | Portfolio | `portfolio/` | one card per project with an honest status chip |
 | The Shopping | `shopping/` | chapter 1 in a book-style reader; illustrations live in `assets/shopping/` |
+| Tiny House | `tiny-house/` | photos, renderings and specs of the White Rabbit Living build |
 | Golf | `mastery/golf/` | item page drawn from `data/modules/golf.json` by `assets/module.js` |
 | Résumé | `resume/` | `Austin-Bradshaw-Resume.pdf` is the downloadable copy |
 | Links | `links/` | link-tree page; add a line per link |

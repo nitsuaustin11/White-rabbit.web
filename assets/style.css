@@ -246,3 +246,31 @@ section p.intro{max-width:62ch;margin:-8px 0 20px;color:var(--mute);font-size:16
 .hbar .track{height:10px;background:var(--soft);border-radius:0 4px 4px 0;position:relative}
 .hbar .fill{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:0 4px 4px 0}
 .hbar .hv{font-family:var(--mono);font-size:13px;text-align:right}
+
+/* tiny house page */
+.th-hero{margin:0 0 34px}
+.th-open{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.th-hero img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 34px}
+@media(max-width:720px){.specs{grid-template-columns:1fr}}
+.specs>div{border-top:1.5px solid var(--ink);padding-top:12px}
+.specs ul{margin-top:6px}
+.specs li{font-size:15.5px;color:var(--mute)}
+.specs li b{color:var(--ink);font-weight:600}
+.th-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:720px){.th-grid{grid-template-columns:repeat(2,1fr)}}
+.th-grid figure{margin:0}
+.th-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line);transition:opacity .15s}
+.th-grid .th-open:hover img{opacity:.85}
+.th-grid figcaption{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:7px}
+.lightbox{position:fixed;inset:0;z-index:50;background:rgba(10,11,13,.94);display:flex;align-items:center;justify-content:center;padding:40px 60px}
+.lightbox[hidden]{display:none}
+.lightbox figure{margin:0;max-width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center}
+.lightbox img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain}
+.lightbox figcaption{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#c9cbd0;margin-top:12px}
+.lightbox button{position:absolute;background:none;border:0;color:#f1f1ee;font-size:40px;line-height:1;cursor:pointer;padding:10px 14px}
+.lightbox button:hover{color:#ef4a4a}
+.lb-close{top:10px;right:14px}
+.lb-prev{left:6px;top:50%;transform:translateY(-50%)}
+.lb-next{right:6px;top:50%;transform:translateY(-50%)}
+@media(max-width:600px){.lightbox{padding:50px 8px}.lb-prev,.lb-next{top:auto;bottom:6px;transform:none}}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-07",
  "now": [
   {
    "title": "Published two golf books",
@@ -197,7 +197,11 @@
    "group": "Building and property",
    "name": "White Rabbit Living",
    "kind": "Available service",
-   "text": "Mobile and custom tiny homes and accessory dwelling units (ADUs: small second homes on the same lot as a main house). Better living, made small. I handle design, budgets, project management and subcontractors, with more than $150,000 of projects in the first year."
+   "text": "Mobile and custom tiny homes and accessory dwelling units (ADUs: small second homes on the same lot as a main house). Better living, made small. My latest build runs on 8,000 W of solar with batteries, carries two 45-gallon water tanks, and has a full kitchen, bathroom and two lofts. More than $150,000 of projects in the first year.",
+   "image": "tiny-house/01-exterior-front-sm.jpg",
+   "feature": true,
+   "link": "tiny-house/",
+   "linkText": "View the tiny house"
   },
   {
    "group": "Building and property",
