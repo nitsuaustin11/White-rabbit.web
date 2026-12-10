@@ -63,7 +63,9 @@ Numbers come from Austin's own logs, summarized, never copied raw. New item page
 
 ## How to send an update
 
-**Path A: the chat can push to GitHub.** Branch `site/<module>-<short-topic>`, edit only `data/site.json`, open a pull request titled `Site: <module> – <change>`. Put the packet below in the description. Do not merge. Austin merges.
+**Path A: the chat can push to GitHub.** Commit to the `pending` branch only, never to `main`. Every push to `main` makes Netlify rebuild the live site, and Austin's Netlify account has limited build credits, so changes collect on `pending` until Austin says to publish. Do not open a pull request (Netlify may build a preview for it, which also uses credits). Start each session with `git fetch origin pending` and commit on top of it. Commit message: `Site: <module> – <change>`, with the packet below in the message body.
+
+**Publishing.** Only when Austin says to publish: merge `pending` into `main` in one push, so the whole batch costs one build.
 
 **Path B: the chat cannot push.** Reply with the packet below. Austin pastes it into the main website chat, which applies it.
 
@@ -91,11 +93,11 @@ Private check: contains no health, legal, financial, or personal-identifier data
 
 - `data/site.json`: the main file chats edit. `data/modules/<item>.json`: an item page, edited by that item's chat.
 - `assets/site.js` and `assets/module.js`: draw the data. Do not edit.
-- `index.html`, `mastery/`, `portfolio/`, `shopping/`, `tiny-house/`: page text. Edited only in the main website chat.
+- `index.html`, `mastery/`, `portfolio/`, `services/`, `shopping/`, `tiny-house/`: page text. Edited only in the main website chat.
 - `resume/`, `links/`, `game-plan/`: also main website chat only. The Game Plan is private to Austin and his dad.
 
 ## Assumptions (Austin, correct any)
 
-- Austin approves and merges everything.
+- Austin approves everything, and decides when `pending` is published to `main`.
 - Statuses stay conservative: a framework counts as built when the plan is written, not when the habit is proven.
 - The Game Plan page is not changed by module chats.

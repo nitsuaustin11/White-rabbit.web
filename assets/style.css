@@ -274,3 +274,33 @@ section p.intro{max-width:62ch;margin:-8px 0 20px;color:var(--mute);font-size:16
 .lb-prev{left:6px;top:50%;transform:translateY(-50%)}
 .lb-next{right:6px;top:50%;transform:translateY(-50%)}
 @media(max-width:600px){.lightbox{padding:50px 8px}.lb-prev,.lb-next{top:auto;bottom:6px;transform:none}}
+
+/* services page */
+.price-terms{display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px}
+@media(max-width:720px){.price-terms{grid-template-columns:1fr}}
+.price-terms div{border-top:1.5px solid var(--ink);padding:12px 0}
+.price-terms b{display:block;font-size:20px;margin:6px 0 4px}
+.price-terms span:not(.label){font-size:14.5px;color:var(--mute)}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 30px}
+@media(max-width:720px){.svc-grid{grid-template-columns:1fr}}
+.svc{padding:14px 0;border-top:1px solid var(--line)}
+.svc-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.svc b{font-size:16.5px}
+.svc .from{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.svc>span{display:block;font-size:14.5px;color:var(--mute);margin-top:3px}
+form.quote{display:grid;gap:14px;max-width:680px}
+form.quote .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:600px){form.quote .row2{grid-template-columns:1fr}}
+form.quote label{display:grid;gap:6px}
+form.quote input,form.quote select,form.quote textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:10px 11px;width:100%}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline:2px solid var(--ink);outline-offset:1px}
+form.quote button{justify-self:start;cursor:pointer}
+form.quote .hp{position:absolute;left:-9999px}
+
+/* narrow screens: header wraps to two rows so all five links fit */
+@media(max-width:640px){
+  .top .wrap{height:auto;flex-wrap:wrap;gap:4px 16px;padding-top:10px;padding-bottom:8px}
+  .top nav{width:100%;display:flex;justify-content:space-between;overflow-x:auto}
+  nav a{padding:7px 5px;font-size:10px;letter-spacing:.06em}
+  nav a:first-child{margin-left:-5px}
+}

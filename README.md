@@ -9,6 +9,7 @@ Plain static site (HTML + one stylesheet). No build step, no dependencies.
 | Game Plan | `game-plan/` | for Dad; `noindex`, not in the menu, share by link |
 | Portfolio | `portfolio/` | one card per project with an honest status chip |
 | The Shopping | `shopping/` | chapter 1 in a book-style reader; illustrations live in `assets/shopping/` |
+| Services | `services/` | handyman and installation services with starting prices and a Netlify quote form (`services/thanks/` after sending) |
 | Tiny House | `tiny-house/` | photos, renderings and specs of the White Rabbit Living build |
 | Golf | `mastery/golf/` | item page drawn from `data/modules/golf.json` by `assets/module.js` |
 | Résumé | `resume/` | `Austin-Bradshaw-Resume.pdf` is the downloadable copy |
@@ -31,3 +32,8 @@ No phone, email, health numbers or lab values are published. Add contact details
 ## Updating the site
 
 Module chats update the site through `data/site.json` only. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Branches
+
+- `pending`: where every change goes first. Pushing here does not rebuild the live site.
+- `main`: the live site. Netlify rebuilds on every push, so `pending` is merged into it only when Austin says to publish.
