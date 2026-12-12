@@ -1,6 +1,8 @@
 # Website Update Protocol
 
-For every Mastery module chat (golf, piano, sleep, strength, and so on). This site is Austin's front door. Module chats feed it through one file, `data/site.json`. Nobody edits page code.
+For every Mastery module chat (golf, piano, sleep, strength, and so on). This site is Austin's public front door: his work, his capabilities and White Rabbit Solutions. Module chats feed it through one file, `data/site.json`. Nobody edits page code.
+
+Personal progress (goals, project stages, the Mastery plan, the Game Plan) is **not** in this repo. It lives in Austin's WhiteRabbit account and shows only on the signed-in dashboard. See "The private dashboard" below.
 
 ## The rule
 
@@ -12,27 +14,21 @@ Publishable:
 - A status change on a module (for example, "Framework built" to "Active").
 - A finished or published project, with a one-to-two sentence description.
 - A new project, book, build or venture Austin wants shown.
-- One plain sentence of progress, with no private numbers.
+- One plain sentence about a public project, with no private numbers.
 
 Never publish, even if Austin asks in the module chat (confirm with him first):
 - Health data: lab results, body scan numbers, weight, medications, supplements, diagnoses.
 - Legal, financial or tenant matters, addresses, phone numbers, account details.
 - Faith, identity or Break Free module content.
+- Personal goals, habit progress, the Mastery plan or the Game Plan. Those go on the private dashboard.
 - Logs, journals, raw notes, or anything copied from a `-LOG` or `-NOTES` file.
 - Anything unfinished presented as finished.
 
 ## File shape
 
-`data/site.json` has three lists. Mastery item pages have their own files (see "Item pages" below).
+`data/site.json` has two lists. Item pages have their own files (see "Item pages" below).
 
 **now** (Home, "Right now"): `{"title": "bold lead", "text": " rest of the sentence"}`. Keep to 3 entries.
-
-**progress** (Mastery, "Where it stands"): `{"area","name","status","note","updated"}`
-- area: `Body`, `Mind`, `Craft and play` or `Structure`
-- status: `Framework built`, `Active`, `Paused`
-- note: one plain sentence, no private numbers
-- updated: `YYYY-MM-DD`
-- optional `"link"` and `"linkText"`: turns the item into a button to its own page (for example `"link": "mastery/golf/"`)
 
 **portfolio** (Portfolio): `{"group","name","kind","status","text"}`, plus optional fields:
 - `"image"`: a cover in `assets/` (for example `covers/round-to-round.jpg`)
@@ -49,7 +45,7 @@ Also set the top-level `"updated"` to today's date.
 
 ## Item pages
 
-A mastery item can have its own page at `mastery/<item>/`, drawn by `assets/module.js` from `data/modules/<item>.json`. Golf is the first (`mastery/golf/`). The file holds `updated`, `eyebrow`, `title`, `status`, `lede` and a list of `sections`. Each section has a `type` and a `title`, plus:
+A portfolio item can have its own page at `<item>/`, drawn by `assets/module.js` from `data/modules/<item>.json`. Golf is the first (`golf/`, linked from the Data-Driven Golf Collection card). The file holds `updated`, `eyebrow`, `title`, `status`, `lede` and a list of `sections`. Each section has a `type` and a `title`, plus:
 - `terms`: `items` of `{"name","text"}` (define words a stranger would not know)
 - `stats`: `items` of `{"value","label","note"}`
 - `chart`: `unit`, `series` of `{"key","name"}` (at most 2, same unit), `rows` of `{"x","label", <key>: number}`
@@ -59,11 +55,27 @@ A mastery item can have its own page at `mastery/<item>/`, drawn by `assets/modu
 - `steps`: `items` of `{"title","text"}`
 - `text`: `text`
 
-Numbers come from Austin's own logs, summarized, never copied raw. New item page: copy `mastery/golf/` to `mastery/<item>/`, change `data-module`, add `data/modules/<item>.json`, and set `"link"` on the item in `data/site.json`. That part happens in the main website chat.
+Numbers come from Austin's own logs, summarized, never copied raw. New item page: copy `golf/` to `<item>/`, change `data-module`, add `data/modules/<item>.json`, and set `"link"` on the portfolio item in `data/site.json`. That part happens in the main website chat.
+
+## The private dashboard
+
+`/dashboard/` is not in any menu and is `noindex`. Austin signs in with his WhiteRabbit (Firebase) email and password; Firestore rules let each account read only its own data. The page reads two heads from his WhiteRabbit account and draws them. **Updating it never touches this repo, so it costs no Netlify build.** Any chat with the WhiteRabbit connector (WRmcp) can update it the moment Austin asks:
+
+**`projects`** (the progress board). Each event is a full snapshot of one project; the latest per `project` id is shown, earlier ones are history.
+- `project`: stable kebab-case id. `name`, `area` (Golf, Books, Stories, Software, Services, Building, Ventures), `note` (one line), `status` (`active`, `paused`, `done`).
+- `parent`: the parent's id for a sub-project (for example `golfers-audit` under `data-driven-golf`), empty for top level. A parent with no stage numbers shows the average of its parts.
+- Stages, each 0–100: `idea`, `prototype` (testing and prototyping), `market` (on the market), `promotion` (promotion and marketing). Overall is their average.
+- `tasks`: one per line, `[x] done` or `[ ] open`. `target`: optional `YYYY-MM-DD`.
+- To update: `log_events` a new snapshot for that project with **every** facet, unchanged ones copied forward. Never edit old snapshots (the projected finish date comes from the change between the first and latest snapshot). Fix a wrong snapshot with `edit_events` only if it was entered in error.
+- New project: log its first snapshot. Remove one: log a snapshot with `status` `done` (or delete its events only if Austin asks).
+
+**`private-pages`** (the Mastery plan and Game Plan tabs). Each event is a full version of one page (`page`, `title`, `html`), in this site's own markup. To change a page, read the latest version, edit it, and log the whole new version.
 
 ## How to send an update
 
-**Path A: the chat can push to GitHub.** Branch `site/<module>-<short-topic>`, edit only `data/site.json`, open a pull request titled `Site: <module> – <change>`. Put the packet below in the description. Do not merge. Austin merges.
+**Path A: the chat can push to GitHub.** Commit to the `pending` branch only, never to `main`. Every push to `main` makes Netlify rebuild the live site, and Austin's Netlify account has limited build credits, so changes collect on `pending` until Austin says to publish. Do not open a pull request (Netlify may build a preview for it, which also uses credits). Start each session with `git fetch origin pending` and commit on top of it. Commit message: `Site: <module> – <change>`, with the packet below in the message body.
+
+**Publishing.** Only when Austin says to publish: merge `pending` into `main` in one push, so the whole batch costs one build.
 
 **Path B: the chat cannot push.** Reply with the packet below. Austin pastes it into the main website chat, which applies it.
 
@@ -72,9 +84,9 @@ Numbers come from Austin's own logs, summarized, never copied raw. New item page
 ```
 SITE UPDATE PACKET
 Module: Piano
-Change type: progress | portfolio | now
+Change type: portfolio | now
 Action: update | add | remove
-Entry (JSON): { "area": "Craft and play", "name": "Piano", "status": "Active", "note": "Practicing daily.", "updated": "2026-12-10" }
+Entry (JSON): { "title": "Learning piano", "text": ", practicing daily on a slow, accurate ramp." }
 Why it is ready to show: Austin has practiced 14 days in a row.
 Private check: contains no health, legal, financial, or personal-identifier data. Yes.
 ```
@@ -91,11 +103,13 @@ Private check: contains no health, legal, financial, or personal-identifier data
 
 - `data/site.json`: the main file chats edit. `data/modules/<item>.json`: an item page, edited by that item's chat.
 - `assets/site.js` and `assets/module.js`: draw the data. Do not edit.
-- `index.html`, `mastery/`, `portfolio/`, `shopping/`, `tiny-house/`: page text. Edited only in the main website chat.
-- `resume/`, `links/`, `game-plan/`: also main website chat only. The Game Plan is private to Austin and his dad.
+- `index.html`, `golf/`, `portfolio/`, `services/`, `shopping/`, `tiny-house/`: page text. Edited only in the main website chat.
+- `resume/`, `links/`: also main website chat only.
+- `dashboard/` and `assets/dashboard.js`: the private dashboard shell (sign-in and drawing). Its content is not in the repo. Do not edit for content changes.
 
 ## Assumptions (Austin, correct any)
 
-- Austin approves and merges everything.
+- Austin approves everything, and decides when `pending` is published to `main`.
 - Statuses stay conservative: a framework counts as built when the plan is written, not when the habit is proven.
-- The Game Plan page is not changed by module chats.
+- The Mastery plan and Game Plan are changed only on Austin's request, as new versions in `private-pages`.
+- Project stage percentages start as Claude's estimates (method `estimated`) until Austin corrects them.
