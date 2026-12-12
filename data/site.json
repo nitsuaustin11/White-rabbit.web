@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-11",
  "now": [
   {
    "title": "Published two golf books",
@@ -10,89 +10,8 @@
    "text": ", organizing store shelves from planograms (the shelf layouts a store follows), and building a lookup tool to make that faster."
   },
   {
-   "title": "Training and tracking",
-   "text": " body, sleep and skills with Log, a self-data app I built."
-  }
- ],
- "progress": [
-  {
-   "area": "Body",
-   "name": "Strength and conditioning",
-   "status": "Framework built",
-   "note": "Plan written: two lifting sessions and two interval sessions a week.",
-   "updated": "2026-10-24"
-  },
-  {
-   "area": "Body",
-   "name": "Recovery and routine",
-   "status": "Framework built",
-   "note": "Heat, cold and recovery routine drafted.",
-   "updated": "2026-10-24"
-  },
-  {
-   "area": "Mind",
-   "name": "Meditation and silence",
-   "status": "Framework built",
-   "note": "Daily sit and silence ramp written. Showing up every day is the focus.",
-   "updated": "2026-10-24"
-  },
-  {
-   "area": "Mind",
-   "name": "Brain and memory",
-   "status": "Framework built",
-   "note": "Study and focus practice drafted.",
-   "updated": "2026-10-24"
-  },
-  {
-   "area": "Craft and play",
-   "name": "Piano",
-   "status": "Framework built",
-   "note": "Practice ramp from 20 minutes to 2 hours a day designed.",
-   "updated": "2026-10-24"
-  },
-  {
-   "area": "Craft and play",
-   "name": "Writing",
-   "status": "Framework built",
-   "note": "Ramp from 3 to 50 pages a week designed.",
-   "updated": "2026-10-24"
-  },
-  {
-   "area": "Craft and play",
-   "name": "Reading and art",
-   "status": "Framework built",
-   "note": "Reading in 300-page arcs and a steady art practice planned.",
-   "updated": "2026-10-24"
-  },
-  {
-   "area": "Craft and play",
-   "name": "Golf",
-   "status": "Active",
-   "note": "Twelve rounds tracked since late October. The golf page shows the numbers and the plan.",
-   "updated": "2026-12-02",
-   "link": "mastery/golf/",
-   "linkText": "Open"
-  },
-  {
-   "area": "Craft and play",
-   "name": "Tennis, ping pong, pickleball, soccer",
-   "status": "Active",
-   "note": "Played regularly, with a log of recurring mistakes for each.",
-   "updated": "2026-10-24"
-  },
-  {
-   "area": "Structure",
-   "name": "Sleep",
-   "status": "Framework built",
-   "note": "Same wake time every day, about seven hours.",
-   "updated": "2026-10-24"
-  },
-  {
-   "area": "Structure",
-   "name": "Reclaim time",
-   "status": "Framework built",
-   "note": "Goal set to cut screen time. Tracking is still being set up.",
-   "updated": "2026-10-24"
+   "title": "Taking on home projects",
+   "text": " through White Rabbit Solutions: small-space optimization, organization systems, custom carpentry and outdoor builds."
   }
  ],
  "portfolio": [
@@ -137,7 +56,9 @@
      "status": "In progress",
      "text": "Measures course management: how much your decisions save or cost."
     }
-   ]
+   ],
+   "link": "golf/",
+   "linkText": "See my own golf numbers"
   },
   {
    "group": "Stories and art",
@@ -197,7 +118,11 @@
    "group": "Building and property",
    "name": "White Rabbit Living",
    "kind": "Available service",
-   "text": "Mobile and custom tiny homes and accessory dwelling units (ADUs: small second homes on the same lot as a main house). Better living, made small. I handle design, budgets, project management and subcontractors, with more than $150,000 of projects in the first year."
+   "text": "Mobile and custom tiny homes and accessory dwelling units (ADUs: small second homes on the same lot as a main house). Better living, made small. My latest build runs on 8,000 W of solar with batteries, carries two 45-gallon water tanks, and has a full kitchen, bathroom and two lofts. More than $150,000 of projects in the first year.",
+   "image": "tiny-house/01-exterior-front-sm.jpg",
+   "feature": true,
+   "link": "tiny-house/",
+   "linkText": "View the tiny house"
   },
   {
    "group": "Building and property",
