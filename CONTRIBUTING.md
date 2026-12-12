@@ -71,7 +71,7 @@ Numbers come from Austin's own logs, summarized, never copied raw. New item page
 
 **`private-pages`** (the Mastery plan and Game Plan tabs). Each event is a full version of one page (`page`, `title`, `html`), in this site's own markup. To change a page, read the latest version, edit it, and log the whole new version.
 
-
+## How to send an update
 
 **Path A: the chat can push to GitHub.** Commit to the `pending` branch only, never to `main`. Every push to `main` makes Netlify rebuild the live site, and Austin's Netlify account has limited build credits, so changes collect on `pending` until Austin says to publish. Do not open a pull request (Netlify may build a preview for it, which also uses credits). Start each session with `git fetch origin pending` and commit on top of it. Commit message: `Site: <module> – <change>`, with the packet below in the message body.
 
