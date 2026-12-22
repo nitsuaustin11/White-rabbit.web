@@ -1,19 +1,32 @@
 {
  "kind": "Live streaming · Game",
  "name": "Chibi Galaxy",
- "tagline": "Turns a TikTok live stream into a game the audience plays.",
+ "tagline": "Turns a TikTok LIVE into a game where viewers' taps, comments and gifts team up to defeat villains.",
  "status": "In progress",
  "proof": "",
  "next": "",
- "problem": "Most live streams only let viewers watch, like and comment.",
- "solution": "The audience’s actions on the stream drive the game on screen.",
- "who": "",
- "how": "",
- "built": "",
+ "problem": "Most live streams only let viewers watch, like and comment, and nothing they do adds up to anything on screen.",
+ "solution": "Every tap, comment, share, follow and gift earns sprites that hit a villain on screen. Viewers beat 20 villains together, and each keeps their own progress.",
+ "who": "Viewers of a TikTok LIVE, and the streamer who runs it.",
+ "how": "Each viewer who joins in gets a little chibi buddy that walks onto a meadow and throws their sprites at the villain. Leaderboards, levels and keeper cards show everyone's progress. Each piece of the screen can be placed on the stream on its own.",
+ "built": "A working game that ran on my own TikTok LIVE in December 2026, plus a Character Studio page where anyone can design their own chibi.",
  "needs": "",
  "links": [],
- "shots": [],
- "keywords": "tiktok social media",
+ "shots": [
+  {
+   "src": "showcase/chibi-galaxy/01-game.jpg",
+   "caption": "The game screen: the villain, a viewer's keeper card and the shared sprite total (practice mode, pretend viewers)"
+  },
+  {
+   "src": "showcase/chibi-galaxy/02-new-villain.jpg",
+   "caption": "A villain is beaten and the next one is on its way, with the top keepers alongside (practice mode, pretend viewers)"
+  },
+  {
+   "src": "showcase/chibi-galaxy/03-character-studio.jpg",
+   "caption": "Character Studio: build your own chibi from parts and try its moods"
+  }
+ ],
+ "keywords": "tiktok social media live stream idle game chibi villains",
  "ready": false,
  "updated": "2026-12-22"
 }
