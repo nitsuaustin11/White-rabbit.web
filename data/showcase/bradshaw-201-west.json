@@ -1,19 +1,24 @@
 {
  "kind": "Commercial warehouse · 2025–2026",
  "name": "Bradshaw 201 West",
- "tagline": "Ran a multi-tenant warehouse property day to day.",
- "status": "",
- "proof": "",
+ "tagline": "Ran a multi-tenant warehouse: the building, the leases and the money.",
+ "status": "Complete",
+ "proof": "About a year of day-to-day management",
  "next": "",
- "problem": "",
- "solution": "",
- "who": "",
- "how": "Handled maintenance, leases, rent and shared-cost billing, and worked with attorneys, engineers and inspectors on regulations and the site plan.",
- "built": "",
+ "problem": "A shared warehouse has many tenants, bills, repairs and rules. When no one owns the whole picture, things get missed.",
+ "solution": "One point of contact for the building, the tenants and the paperwork.",
+ "who": "The property’s owner and its tenants.",
+ "how": "Handled maintenance, leases, rent and shared-cost billing. Worked with attorneys on regulations, engineers on the site plan, and inspectors on safety and code.",
+ "built": "Managed from October 2025 to September 2026.",
  "needs": "",
  "links": [],
- "shots": [],
+ "shots": [
+  {
+   "src": "showcase/bradshaw-201-west/01-what-i-ran.jpg",
+   "caption": "What day-to-day management covered"
+  }
+ ],
  "keywords": "property management operations logistics",
- "ready": false,
+ "ready": true,
  "updated": "2026-12-22"
 }

@@ -1,15 +1,15 @@
 {
  "kind": "Manga · Writing and illustration",
  "name": "The Shopping",
- "tagline": "A doorway stands in the center of the market. Almost no one comes back.",
+ "tagline": "In a stacked city, a stone doorway stands at the center of the market. Almost no one comes back through it.",
  "status": "In progress",
  "proof": "First chapter readable now",
  "next": "",
  "problem": "",
  "solution": "",
- "who": "",
+ "who": "Readers of manga and dark adventure stories.",
  "how": "In a city stacked three floors high by class, going through the doorway is called going shopping. Then a boy walks in after a soccer ball.",
- "built": "The first chapter, written and illustrated.",
+ "built": "The first chapter, written and illustrated. It takes about 20 minutes to read.",
  "needs": "",
  "links": [
   {
@@ -36,6 +36,6 @@
   }
  ],
  "keywords": "story comic art",
- "ready": false,
+ "ready": true,
  "updated": "2026-12-22"
 }

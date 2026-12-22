@@ -1,15 +1,15 @@
 {
- "kind": "Tiny homes · Design and build",
+ "kind": "Tiny homes · Designed and built",
  "name": "White Rabbit Living",
  "tagline": "Custom tiny homes that make their own power and carry their own water.",
  "status": "Built",
- "proof": "More than $150,000 of projects in the first year",
+ "proof": "A finished home, with more than $150,000 of projects in the company’s first year",
  "next": "",
- "problem": "A full-size home is expensive, fixed in one place and dependent on utility hookups.",
- "solution": "A complete home on a trailer, with solar and batteries, water tanks, a full kitchen, a bathroom and two lofts.",
- "who": "",
- "how": "Designed and built from start to finish: layout, budget, subcontractors and construction.",
- "built": "The latest build has 8,000 watts of solar with batteries and two 45-gallon water tanks. It can also plug into the grid.",
+ "problem": "A standard house is expensive, stays in one place, and needs power, water and sewer lines run to it.",
+ "solution": "A complete home on a trailer that makes its own power, carries its own water and needs no sewer hookup.",
+ "who": "People who want a smaller home, a guest house or a rental on land they already have, or a home they can move.",
+ "how": "Solar and batteries run the house, or it plugs into the grid. Two 45-gallon tanks hold the water. An incinerating toilet burns waste down to ash. Stairs double as storage and hide the washer and water heater.",
+ "built": "One finished house on a two-axle trailer, with 8,000 watts of solar, a full kitchen, a full bathroom, a washer, heating and cooling, and two lofts.",
  "needs": "",
  "links": [
   {
@@ -20,27 +20,31 @@
  "shots": [
   {
    "src": "tiny-house/01-exterior-front.jpg",
-   "caption": "Front corner"
+   "caption": "Front corner · AI rendering made from photos of the finished house"
   },
   {
    "src": "tiny-house/06-kitchen-stairs.jpg",
-   "caption": "Kitchen and storage stairs"
+   "caption": "Kitchen and storage stairs · AI rendering made from photos of the finished house"
   },
   {
    "src": "tiny-house/07-living-ladder.jpg",
-   "caption": "Living room"
-  },
-  {
-   "src": "tiny-house/02-exterior-rear.jpg",
-   "caption": "Rear corner"
-  },
-  {
-   "src": "tiny-house/08-floor-plan.jpg",
-   "caption": "Floor plan · rendering"
+   "caption": "Living room · AI rendering made from photos of the finished house"
   },
   {
    "src": "tiny-house/09-cutaway-kitchen.jpg",
-   "caption": "Kitchen side · rendering"
+   "caption": "Cutaway, kitchen side · AI rendering made from photos of the finished house"
+  },
+  {
+   "src": "tiny-house/10-cutaway-entry.jpg",
+   "caption": "Cutaway, entry side · AI rendering made from photos of the finished house"
+  },
+  {
+   "src": "tiny-house/08-floor-plan.jpg",
+   "caption": "Floor plan from above · AI rendering made from photos of the finished house"
+  },
+  {
+   "src": "tiny-house/02-exterior-rear.jpg",
+   "caption": "Rear corner · AI rendering made from photos of the finished house"
   }
  ],
  "keywords": "adu house construction solar",
