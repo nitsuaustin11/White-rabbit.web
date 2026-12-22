@@ -1,0 +1,32 @@
+{
+ "kind": "Web app · Live streaming",
+ "name": "pips.",
+ "tagline": "A tiny AI character that peeks into your live stream and chats with your viewers.",
+ "status": "In progress",
+ "proof": "",
+ "next": "",
+ "problem": "Streamers can’t answer every comment while they play, build or talk, so many viewers never get a reply.",
+ "solution": "A small character with its own name and personality peeks in from the edge of the stream and answers chat, one short sentence at a time.",
+ "who": "Streamers on TikTok LIVE and Twitch.",
+ "how": "Pick a character and name it. Choose where on screen it peeks in. Paste one private overlay link into OBS or TikTok LIVE Studio, and key out the background colour.",
+ "built": "A storefront, a dashboard with a live preview, the on-stream overlay and six characters. It runs on my own computer, where I’m testing it on my own TikTok LIVE. The live TikTok chat connection is still being fixed.",
+ "needs": "Going online, with real sign-in and a monthly plan.",
+ "links": [],
+ "shots": [
+  {
+   "src": "showcase/pips/01-storefront.jpg",
+   "caption": "The storefront, with Pip answering chat on a pretend stream"
+  },
+  {
+   "src": "showcase/pips/02-dashboard.jpg",
+   "caption": "The dashboard: pick a character, shape where it peeks in, see a live preview (test mode)"
+  },
+  {
+   "src": "showcase/pips/03-characters.jpg",
+   "caption": "The six characters a streamer can pick from"
+  }
+ ],
+ "keywords": "tiktok twitch stream overlay chat bot co-host streamer obs",
+ "ready": false,
+ "updated": "2026-12-22"
+}
