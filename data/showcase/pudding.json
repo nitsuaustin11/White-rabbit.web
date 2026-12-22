@@ -1,0 +1,32 @@
+{
+ "kind": "Virtual pet · Game",
+ "name": "Pudding and Pip",
+ "tagline": "A cute virtual pet that thinks for itself, reacts when you pet or bathe it, and can be redrawn live by AI in any art style.",
+ "status": "Prototype",
+ "proof": "",
+ "next": "",
+ "problem": "Most virtual pets repeat the same canned animations, so they stop feeling alive after a few minutes.",
+ "solution": "The pet works out every movement as it happens and decides what to do from its own needs. An optional Dream mode has an AI redraw the scene live in a chosen style while it plays.",
+ "who": "",
+ "how": "Pick a pet: Pudding the cat or Pip the bunny. Throw the ball, drop a treat, or pet, brush and soap it, and it reacts where you touch. Type to it and it answers with a mood. Dream mode picks a look, like storybook, claymation or crochet.",
+ "built": "A working browser prototype with two pets, a room, care tools and the live AI Dream mode, which is still being tuned.",
+ "needs": "",
+ "links": [],
+ "shots": [
+  {
+   "src": "showcase/pudding/01-pip-home.jpg",
+   "caption": "Pip the bunny in his room (room art made with Midjourney)"
+  },
+  {
+   "src": "showcase/pudding/02-bath.jpg",
+   "caption": "Bath time: foam where you scrub, bubbles and hearts"
+  },
+  {
+   "src": "showcase/pudding/03-pudding.jpg",
+   "caption": "Pudding the cat chasing the ball"
+  }
+ ],
+ "keywords": "virtual pet tamagotchi bunny cat ai animation cute dream mode",
+ "ready": false,
+ "updated": "2026-12-22"
+}
