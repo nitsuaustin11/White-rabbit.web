@@ -1,0 +1,24 @@
+{
+ "kind": "Book · Self-actualization",
+ "name": "The White Rabbit’s Advice",
+ "tagline": "A book on becoming your best self, where every piece of advice comes with an action.",
+ "status": "In progress",
+ "proof": "",
+ "next": "",
+ "problem": "Most self-help advice sounds good but never says what to do next.",
+ "solution": "Every piece of advice comes with an action to follow, plus a 23-day meditation course.",
+ "who": "People working on themselves who want something to do, not only something to read.",
+ "how": "Five parts: self-realization, self-control, independence, well-being and creation. Each piece of advice ends with an action.",
+ "built": "In progress. The cover is designed.",
+ "needs": "",
+ "links": [],
+ "shots": [
+  {
+   "src": "covers/the-white-rabbits-advice.jpg",
+   "caption": "Book cover"
+  }
+ ],
+ "keywords": "mastery self help",
+ "ready": false,
+ "updated": "2026-12-22"
+}

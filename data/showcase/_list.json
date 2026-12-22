@@ -1,0 +1,50 @@
+{
+ "groups": [
+  {
+   "name": "Operations and software",
+   "items": [
+    "shelf-finder",
+    "log",
+    "master-counter",
+    "love-connection",
+    "modality-library"
+   ]
+  },
+  {
+   "name": "Golf and sports",
+   "items": [
+    "data-driven-golf",
+    "golf-caddie-service",
+    "golf-sensors",
+    "fitchallenge"
+   ]
+  },
+  {
+   "name": "Building and power",
+   "items": [
+    "white-rabbit-living",
+    "off-grid-power",
+    "remodels-and-containers",
+    "bradshaw-201-west"
+   ]
+  },
+  {
+   "name": "Books and stories",
+   "items": [
+    "white-rabbits-advice",
+    "the-shopping"
+   ]
+  },
+  {
+   "name": "Ventures",
+   "items": [
+    "chibi-galaxy",
+    "pudding",
+    "pips",
+    "custom-pokemon-cards",
+    "headlight-replacement",
+    "nft-social-platform"
+   ]
+  }
+ ]
+}

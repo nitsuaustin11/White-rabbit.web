@@ -1,0 +1,28 @@
+{
+ "kind": "Service · Design and installation",
+ "name": "Solar and Off-Grid Power",
+ "tagline": "Real household power, anywhere the grid doesn’t reach.",
+ "status": "Available service",
+ "proof": "An 8,000-watt solar system powering a finished tiny house",
+ "next": "Finish testing the semi truck system",
+ "problem": "Trailers, trucks, sheds and small homes need real power, but a grid hookup is often costly or impossible.",
+ "solution": "A complete solar and battery system, sized around what the owner actually needs to run.",
+ "who": "Owners of trailers, semi trucks, tiny homes, sheds and remote property.",
+ "how": "List what has to run and for how long. Size the batteries and panels to match. Install it, test it, and hand over a simple visual guide the owner can follow.",
+ "built": "Multiple solar and electrical installations in homes and commercial buildings, including the tiny house. A system to run a 120-volt air conditioner on a semi truck is installed and being tested.",
+ "needs": "",
+ "links": [],
+ "shots": [
+  {
+   "src": "showcase/off-grid-power/01-how-it-works.jpg",
+   "caption": "How a system works, from the panels to the outlet"
+  },
+  {
+   "src": "tiny-house/02-exterior-rear.jpg",
+   "caption": "The solar-powered tiny house · AI rendering made from photos of the finished house"
+  }
+ ],
+ "keywords": "solar panels installation electrical battery truck mini split",
+ "ready": false,
+ "updated": "2026-12-22"
+}

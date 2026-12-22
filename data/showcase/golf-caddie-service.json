@@ -1,0 +1,24 @@
+{
+ "kind": "Service · Golf",
+ "name": "Golf Caddie and Data Service",
+ "tagline": "A caddie who also records every shot you hit.",
+ "status": "Idea",
+ "proof": "",
+ "next": "First client by the end of April 2027",
+ "problem": "Players rarely track their own rounds, because recording every shot interrupts the game.",
+ "solution": "The caddie records each shot in a Data-Driven Golf booklet while the player just plays.",
+ "who": "Golfers who want to know their numbers without stopping to write them down.",
+ "how": "The caddie walks the round, carries the bag and logs every stroke. The golfer leaves with a complete record of the round.",
+ "built": "The recording booklet, Round to Round, is published. The service has not had its first client yet.",
+ "needs": "",
+ "links": [],
+ "shots": [
+  {
+   "src": "showcase/golf-caddie-service/01-booklet.jpg",
+   "caption": "Round to Round, the booklet the caddie records in"
+  }
+ ],
+ "keywords": "sports training",
+ "ready": true,
+ "updated": "2026-12-22"
+}

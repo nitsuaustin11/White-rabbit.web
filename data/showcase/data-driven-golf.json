@@ -1,0 +1,36 @@
+{
+ "kind": "Product line · Golf",
+ "name": "Data‑Driven Golf",
+ "tagline": "Golf workbooks that show where you lose strokes: the shot itself, pressure on the course, or your decisions.",
+ "status": "In progress",
+ "proof": "Two books published on Amazon",
+ "next": "All four books on Amazon by the end of February 2027",
+ "problem": "Golfers practice without knowing which part of their game costs them the most strokes.",
+ "solution": "A set of workbooks that measure the shots, the pressure and the decisions, each against a golfer who usually shoots par.",
+ "who": "Golfers who want to improve and would rather measure than guess.",
+ "how": "The Golfer’s Audit measures your practice shots against a scratch golfer. Round to Round gives one page per hole: record the hole and every stroke. After the round, an analysis page compares the course with your Audit.",
+ "built": "The Golfer’s Audit and Round to Round are published. Larger-print hole pages for Round to Round are being laid out. The Golfer’s Audit: Simplified and The Game Plan are in progress.",
+ "needs": "",
+ "links": [],
+ "shots": [
+  {
+   "src": "showcase/data-driven-golf/01-round-to-round.jpg",
+   "caption": "Round to Round: the cover and a filled-in example hole page"
+  },
+  {
+   "src": "showcase/data-driven-golf/02-analysis-and-round-info.jpg",
+   "caption": "Round to Round: the after-round analysis page and the round info page"
+  },
+  {
+   "src": "showcase/data-driven-golf/03-large-print-revision.jpg",
+   "caption": "In progress: the current hole page (left) and the larger-print draft (right)"
+  },
+  {
+   "src": "showcase/data-driven-golf/04-the-four-books.jpg",
+   "caption": "The four book covers"
+  }
+ ],
+ "keywords": "data-driven golf sports training book audit scorecard logbook round tracker course management practice",
+ "ready": false,
+ "updated": "2026-12-22"
+}

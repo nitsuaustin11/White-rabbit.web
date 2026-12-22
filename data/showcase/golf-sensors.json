@@ -1,0 +1,19 @@
+{
+ "kind": "Hardware · Golf",
+ "name": "Golf Swing Sensors",
+ "tagline": "Small sensors for the club and body, plus a stick-on face pad, that show your swing and exactly where you hit the ball.",
+ "status": "Idea",
+ "proof": "",
+ "next": "",
+ "problem": "A golf swing is too fast to feel what the club and body did, or exactly where the ball hit the face. Tools that measure this are mostly expensive studio machines.",
+ "solution": "Small clip-on sensors and a thin pad for the club face send each swing to a phone app, so a golfer sees their motion and contact point right after the shot.",
+ "who": "Golfers who practice at the range or with a coach. Made for practice, not tournament play.",
+ "how": "Clip sensors on the club, wrists, head or anywhere you choose. Stick the pad on the club face. Swing, and the app shows the swing and where the ball made contact.",
+ "built": "Research and a build plan. No prototype yet.",
+ "needs": "Prototype parts, a custom circuit board and case, and manufacturing partners.",
+ "links": [],
+ "shots": [],
+ "keywords": "golf swing sensor motion tracker impact location club face pad wearable data-driven golf hardware",
+ "ready": false,
+ "updated": "2026-12-22"
+}

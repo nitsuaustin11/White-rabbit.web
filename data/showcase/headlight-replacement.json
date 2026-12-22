@@ -1,0 +1,24 @@
+{
+ "kind": "Service · Automotive",
+ "name": "Mobile Headlight Replacement",
+ "tagline": "A burned-out headlight, swapped at your car in under 20 minutes.",
+ "status": "Idea",
+ "proof": "",
+ "next": "",
+ "problem": "Driving with a dead headlight is unsafe and can get you a ticket, but fixing it means finding the right bulb or waiting at a shop.",
+ "solution": "The new bulb comes to the car and is fitted on the spot.",
+ "who": "Drivers with a burned-out headlight, and places with a lot full of cars, like apartment complexes.",
+ "how": "Spot or report the dead headlight, match the bulb to the car, and swap it where the car is parked.",
+ "built": "",
+ "needs": "",
+ "links": [],
+ "shots": [
+  {
+   "src": "showcase/headlight-replacement/01-how-it-works.jpg",
+   "caption": "How the service works"
+  }
+ ],
+ "keywords": "car",
+ "ready": false,
+ "updated": "2026-12-22"
+}
