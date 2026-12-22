@@ -6,6 +6,8 @@ For every Mastery module chat (golf, piano, sleep, strength, and so on). This si
 
 A chat may change **only `data/site.json`**, plus its own page file in `data/modules/` if its item has a page (for example the golf chat may edit `data/modules/golf.json`). The pages read those files and draw themselves. Austin approves every change before it goes live.
 
+**Exception: the showcase.** Pages in `showcase/` have one file per project and their own steps, so chats can work at the same time. Follow [SHOWCASE.md](SHOWCASE.md) for those. The "never publish" list below still applies.
+
 ## What may go on the site
 
 Publishable:

@@ -1,0 +1,29 @@
+{
+ "kind": "App · Blackjack training",
+ "name": "Master Counter",
+ "tagline": "Practice card counting until it is automatic.",
+ "status": "Live",
+ "proof": "On the App Store",
+ "next": "",
+ "problem": "Card counting means tracking dealt cards to know when the deck favors the player. It takes a lot of practice, and a casino is an expensive place to learn.",
+ "solution": "Simulated blackjack that deals hands, checks your count and drills your decisions.",
+ "who": "",
+ "how": "",
+ "built": "A finished app, available on the App Store.",
+ "needs": "",
+ "links": [
+  {
+   "text": "Open in the App Store",
+   "url": "https://apps.apple.com/us/app/master-counter/id6759072282"
+  }
+ ],
+ "shots": [
+  {
+   "src": "apps/master-counter.png",
+   "caption": "App icon"
+  }
+ ],
+ "keywords": "cards casino game",
+ "ready": false,
+ "updated": "2026-12-22"
+}

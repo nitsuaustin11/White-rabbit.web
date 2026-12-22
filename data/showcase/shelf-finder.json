@@ -1,0 +1,32 @@
+{
+ "kind": "Web app · Operations",
+ "name": "Shelf Finder",
+ "tagline": "Scan any item and see exactly where it belongs on the shelf.",
+ "status": "In progress",
+ "proof": "77 shelves and 4,540 items loaded",
+ "next": "All 100 or so store shelves loaded",
+ "problem": "Store shelves follow printed layouts. Finding one item’s spot means searching page after page of tiny numbers.",
+ "solution": "One search or barcode scan returns the shelf, the row and the position, with a drawing of the shelf.",
+ "who": "Anyone who stocks, picks or resets products: stores, warehouses and order fulfillment teams.",
+ "how": "Three tools. Find locates an item. Match confirms a product is the right one. Freight sorts incoming boxes onto carts by aisle, so each cart goes to one place.",
+ "built": "A working web app, made for my own job organizing store shelves.",
+ "needs": "",
+ "links": [],
+ "shots": [
+  {
+   "src": "showcase/shelf-finder/01-find.jpg",
+   "caption": "Find: an item number returns the shelf, row and position"
+  },
+  {
+   "src": "showcase/shelf-finder/02-freight.jpg",
+   "caption": "Freight: sorts incoming products onto carts by aisle"
+  },
+  {
+   "src": "showcase/shelf-finder/03-match.jpg",
+   "caption": "Match: confirms a scanned product is the one you want"
+  }
+ ],
+ "keywords": "warehouse inventory fulfillment logistics barcode",
+ "ready": false,
+ "updated": "2026-12-22"
+}

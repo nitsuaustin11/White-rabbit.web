@@ -1,0 +1,19 @@
+{
+ "kind": "Service · Solar and battery",
+ "name": "Off-Grid Power Systems",
+ "tagline": "Power for anything that can’t plug into the grid.",
+ "status": "In progress",
+ "proof": "",
+ "next": "",
+ "problem": "Trailers, trucks, sheds and small homes often need real power where there is no hookup.",
+ "solution": "Standalone solar and battery systems, designed around what the owner needs to run.",
+ "who": "",
+ "how": "",
+ "built": "The current build is designed to run a 120-volt air conditioner on a semi truck.",
+ "needs": "",
+ "links": [],
+ "shots": [],
+ "keywords": "solar electrical truck",
+ "ready": false,
+ "updated": "2026-12-22"
+}

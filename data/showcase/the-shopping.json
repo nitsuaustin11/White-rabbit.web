@@ -1,0 +1,41 @@
+{
+ "kind": "Manga · Writing and illustration",
+ "name": "The Shopping",
+ "tagline": "A doorway stands in the center of the market. Almost no one comes back.",
+ "status": "In progress",
+ "proof": "First chapter readable now",
+ "next": "",
+ "problem": "",
+ "solution": "",
+ "who": "",
+ "how": "In a city stacked three floors high by class, going through the doorway is called going shopping. Then a boy walks in after a soccer ball.",
+ "built": "The first chapter, written and illustrated.",
+ "needs": "",
+ "links": [
+  {
+   "text": "Read the first chapter",
+   "url": "shopping/"
+  }
+ ],
+ "shots": [
+  {
+   "src": "shopping/thumb.jpg",
+   "caption": "The Shopping"
+  },
+  {
+   "src": "shopping/03-the-city.jpg",
+   "caption": "The city"
+  },
+  {
+   "src": "shopping/05-discovery.jpg",
+   "caption": "The discovery"
+  },
+  {
+   "src": "shopping/06-entrance.jpg",
+   "caption": "The entrance"
+  }
+ ],
+ "keywords": "story comic art",
+ "ready": false,
+ "updated": "2026-12-22"
+}

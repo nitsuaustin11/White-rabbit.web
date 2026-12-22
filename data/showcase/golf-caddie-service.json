@@ -1,0 +1,19 @@
+{
+ "kind": "Service · Golf",
+ "name": "Golf Caddie and Data Service",
+ "tagline": "A caddie who also records every shot you hit.",
+ "status": "",
+ "proof": "",
+ "next": "First client by the end of April 2027",
+ "problem": "Players rarely track their own rounds, because recording every shot interrupts the game.",
+ "solution": "The caddie records each shot in a Data-Driven Golf booklet while the player just plays.",
+ "who": "",
+ "how": "",
+ "built": "",
+ "needs": "",
+ "links": [],
+ "shots": [],
+ "keywords": "sports training",
+ "ready": false,
+ "updated": "2026-12-22"
+}

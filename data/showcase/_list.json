@@ -1,0 +1,44 @@
+{
+ "groups": [
+  {
+   "name": "Operations and software",
+   "items": [
+    "shelf-finder",
+    "log",
+    "master-counter",
+    "love-connection",
+    "modality-library"
+   ]
+  },
+  {
+   "name": "Golf and sports",
+   "items": [
+    "data-driven-golf",
+    "golf-caddie-service"
+   ]
+  },
+  {
+   "name": "Building and power",
+   "items": [
+    "white-rabbit-living",
+    "off-grid-power",
+    "bradshaw-201-west"
+   ]
+  },
+  {
+   "name": "Books and stories",
+   "items": [
+    "white-rabbits-advice",
+    "the-shopping"
+   ]
+  },
+  {
+   "name": "Ventures",
+   "items": [
+    "chibi-galaxy",
+    "custom-pokemon-cards",
+    "headlight-replacement"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "Product line · Golf",
+ "name": "Data‑Driven Golf",
+ "tagline": "Shows golfers exactly where they lose strokes.",
+ "status": "In progress",
+ "proof": "Two books published on Amazon",
+ "next": "All four books on Amazon by the end of February 2027",
+ "problem": "Golfers practice without knowing which part of their game costs them the most strokes.",
+ "solution": "A set of workbooks that measure the shots, the pressure and the decisions, each against a golfer who usually shoots par.",
+ "who": "Golfers who want to improve and would rather measure than guess.",
+ "how": "The Golfer’s Audit measures practice shots. Round to Round logs every stroke of a real round and compares it with the Audit.",
+ "built": "The Golfer’s Audit and Round to Round are published. Two more books are in progress.",
+ "needs": "",
+ "links": [],
+ "shots": [
+  {
+   "src": "cover.png",
+   "caption": "The Golfer’s Audit · published"
+  },
+  {
+   "src": "covers/round-to-round.jpg",
+   "caption": "Round to Round · published"
+  },
+  {
+   "src": "covers/golfers-audit-simplified.jpg",
+   "caption": "The Golfer’s Audit: Simplified · in progress"
+  },
+  {
+   "src": "covers/the-game-plan.jpg",
+   "caption": "The Game Plan · in progress"
+  }
+ ],
+ "keywords": "data-driven golf sports training book audit",
+ "ready": false,
+ "updated": "2026-12-22"
+}

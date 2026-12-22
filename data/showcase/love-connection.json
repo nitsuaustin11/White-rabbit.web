@@ -1,0 +1,24 @@
+{
+ "kind": "App · Relationships",
+ "name": "Love Connection",
+ "tagline": "Helps two people understand how each other thinks.",
+ "status": "In progress",
+ "proof": "",
+ "next": "",
+ "problem": "Couples often argue because each person assumes the other thinks the way they do.",
+ "solution": "A personality assessment for each partner, paired with an AI guide that helps them talk through conflict.",
+ "who": "",
+ "how": "",
+ "built": "",
+ "needs": "",
+ "links": [],
+ "shots": [
+  {
+   "src": "apps/love.png",
+   "caption": "App icon"
+  }
+ ],
+ "keywords": "dating couples it takes two",
+ "ready": false,
+ "updated": "2026-12-22"
+}
