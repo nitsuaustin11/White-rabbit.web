@@ -15,6 +15,7 @@ a plain list, then one presentation page per project (title, problem, solution, 
 2. `git fetch origin showcase && git checkout -B showcase origin/showcase`. **Work on `showcase`, never on `main`.** Pushing to `main` publishes the site and costs Netlify credits.
 3. Find your slug in `data/showcase/_list.json` and open its file. It already has a draft: correct it, don't start over.
 4. Add 2 to 5 images to `assets/showcase/<slug>/`: `01-name.jpg`, 1600 px wide, under 600 KB. The first one is the big image on the title screen, so pick the clearest. Take real screenshots of the real product. Label any render or mockup in its caption ("Concept render").
+   Videos work too: a silent `.mp4` (H.264, 1280 px wide, 10 to 20 seconds, under 8 MB) plus a poster `.jpg` with the same name. It loops on the page. Crop out browser tabs and cut loading time.
 5. Run `python3 tools/check_showcase.py <slug>` until it prints OK.
 6. Look at your page: `python3 -m http.server 8000`, open `http://localhost:8000/showcase/#<slug>` at 1440 x 900.
 7. Commit **only your own paths**, then push:
@@ -53,7 +54,7 @@ Empty fields are hidden on the page. Long fields (`problem` to `needs`) stay und
 ## Writing
 - Write for someone reading over austin's shoulder: short, plain, no jargon.
 - Be honest. Never present planned work as finished, and never invent users, sales or results. Leave the field empty and tell austin what is missing.
-- **This repo and site are public.** No health, legal or financial details, contact details, passwords or customer names. For an unreleased invention, say what it does for the user, not how it works inside: publishing the mechanism can cost patent rights.
+- **This repo and site are public.** Check every screenshot too: never show Break Free, blood pressure or other health readings, or personal habit streaks. No health, legal or financial details, contact details, passwords or customer names. For an unreleased invention, say what it does for the user, not how it works inside: publishing the mechanism can cost patent rights.
 
 ## Publishing (main website chat only, when austin says "publish")
 `python3 tools/check_showcase.py`, then one merge of `showcase` into `main` and one push. `showcase/?check` lists what each project still needs.

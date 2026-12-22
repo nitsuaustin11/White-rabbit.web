@@ -14,24 +14,16 @@
  "links": [],
  "shots": [
   {
-   "src": "showcase/log/01-tasks-the-day.jpg",
-   "caption": "The day's tasks, each scored against its own criteria"
-  },
-  {
    "src": "showcase/log/02-diet-criteria.jpg",
    "caption": "One task opened up: every criterion with its own target and progress"
   },
   {
+   "src": "showcase/log/04-growth-level.jpg",
+   "caption": "Level and points earned over the last 30 days"
+  },
+  {
    "src": "showcase/log/03-goals.jpg",
    "caption": "A goal tracked over months, in attain and sustain phases"
-  },
-  {
-   "src": "showcase/log/04-growth-level.jpg",
-   "caption": "Level and points earned, broken down by task"
-  },
-  {
-   "src": "showcase/log/05-logs-data.jpg",
-   "caption": "The data streams behind the scores, at 30-day and 1-day range"
   }
  ],
  "keywords": "white rabbit habits goals self-tracking data journal",

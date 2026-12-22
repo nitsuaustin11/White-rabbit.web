@@ -16,9 +16,20 @@
     if (!p.ready) m.push('final review by its own chat');
     return m;
   }
+  /* A video (.mp4) plays muted on a loop; its poster is the .jpg with the same name. */
+  function setVideo(v, src, cap) {
+    v.muted = v.loop = v.playsInline = true; v.preload = 'metadata'; v.poster = src.replace(/mp4$/, 'jpg'); v.src = src; v.setAttribute('aria-label', cap || 'Video');
+    if (!matchMedia('(prefers-reduced-motion:reduce)').matches) v.autoplay = true;
+  }
+  function zoomVideo(src, cap) {
+    var z = document.getElementById('zoom'), i = z.querySelector('img'), v = el('video'); i.hidden = true; setVideo(v, src, cap); v.controls = true;
+    i.after(v); z.querySelector('p').textContent = cap || '';
+    z.addEventListener('close', function () { v.remove(); i.hidden = false; }, { once: true }); z.showModal();
+  }
   function shot(s, eager) {
-    var b = el('button', 'sc-shot'), i = el('img'); b.type = 'button';
-    i.src = new URL('assets/' + s.src, root); i.alt = s.caption || ''; if (!eager) i.loading = 'lazy';
+    var b = el('button', 'sc-shot'), src = new URL('assets/' + s.src, root).href, vid = /\.mp4$/.test(src), i = el(vid ? 'video' : 'img'); b.type = 'button';
+    if (vid) { setVideo(i, src, s.caption); b.onclick = function () { zoomVideo(src, s.caption); }; return add(b, i, s.caption ? el('span', null, s.caption) : null); }
+    i.src = src; i.alt = s.caption || ''; if (!eager) i.loading = 'lazy';
     b.onclick = function () { var z = document.getElementById('zoom'); z.querySelector('img').src = i.src; z.querySelector('img').alt = i.alt; z.querySelector('p').textContent = s.caption || ''; z.showModal(); };
     return add(b, i, s.caption ? el('span', null, s.caption) : null);
   }
