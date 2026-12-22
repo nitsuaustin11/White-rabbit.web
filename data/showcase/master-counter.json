@@ -1,29 +1,37 @@
 {
- "kind": "App · Blackjack training",
+ "kind": "App · Card counting",
  "name": "Master Counter",
- "tagline": "Practice card counting until it is automatic.",
+ "tagline": "Practice card counting until it is automatic, on a blackjack table that plays by real rules.",
  "status": "Live",
- "proof": "On the App Store",
+ "proof": "Free on the US App Store",
  "next": "",
- "problem": "Card counting means tracking dealt cards to know when the deck favors the player. It takes a lot of practice, and a casino is an expensive place to learn.",
- "solution": "Simulated blackjack that deals hands, checks your count and drills your decisions.",
- "who": "",
- "how": "",
- "built": "A finished app, available on the App Store.",
+ "problem": "Card counting is simple to explain and hard to do. Knowing the system takes an afternoon; keeping the count at table speed, while playing your hand, takes tens of hours. A casino is an expensive place to practise.",
+ "solution": "A trainer that deals cards at whatever speed you choose, checks your running count, and then lets you play real hands with the count running alongside.",
+ "who": "Blackjack players learning to count, and anyone who wants the skill without paying a casino to teach it.",
+ "how": "Pick a counting system and drill: cards deal, you keep the count, and the app tells you whether you were right. Then play a full blackjack table with the count visible, setting decks, penetration, dealer rules and bet limits to match the game you want to practise for.",
+ "built": "Live on the App Store. Four counting systems (Hi-Lo, Hi-Opt I, Hi-Opt II, Zen), four timed practice modes, a blackjack simulator with configurable table rules and side bets, lifetime statistics, and a Live Casino Tracker that logs real trips privately on the phone.",
  "needs": "",
  "links": [
   {
    "text": "Open in the App Store",
    "url": "https://apps.apple.com/us/app/master-counter/id6759072282"
+  },
+  {
+   "text": "Website",
+   "url": "https://mastercounter.netlify.app/"
   }
  ],
  "shots": [
   {
-   "src": "apps/master-counter.png",
-   "caption": "App icon"
+   "src": "showcase/master-counter/01-counting-drill.jpg",
+   "caption": "The Quick Counter drill, and the live Hi-Lo breakdown shown during a hand"
+  },
+  {
+   "src": "showcase/master-counter/02-blackjack-simulator.jpg",
+   "caption": "Two split hands played out, and the saved tables you can set rules on"
   }
  ],
- "keywords": "cards casino game",
+ "keywords": "blackjack card counting hi-lo hi-opt zen true count running count trainer drill casino practice iphone ios simulator",
  "ready": false,
  "updated": "2026-12-22"
 }
