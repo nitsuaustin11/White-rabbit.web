@@ -1,24 +1,36 @@
 {
- "kind": "App · Relationships",
+ "kind": "iPhone app · Relationships",
  "name": "Love Connection",
- "tagline": "Helps two people understand how each other thinks.",
- "status": "In progress",
+ "tagline": "Helps two people say what they feel and understand how each other thinks.",
+ "status": "Built",
  "proof": "",
  "next": "",
- "problem": "Couples often argue because each person assumes the other thinks the way they do.",
- "solution": "A personality assessment for each partner, paired with an AI guide that helps them talk through conflict.",
- "who": "",
- "how": "",
- "built": "",
+ "problem": "Couples often argue because each person assumes the other thinks the way they do. In the moment, it is hard to say what you feel, or to hear the other side.",
+ "solution": "Each person answers a short check-in about what they feel before the chat opens. An AI guide that knows both personalities then helps them talk it through.",
+ "who": "Couples first. Also close friends or family who want to understand each other better.",
+ "how": "1. Add your personality type, human needs and love languages from tests you have taken. 2. Pick a feeling and answer a few questions. 3. Keep it private, send it to someone, or talk it over with the AI. 4. The other person checks in too, and the chat opens.",
+ "built": "A finished iPhone app, named LoveConnect, with accounts, contacts, check-ins, shared chats, AI replies, and reporting and blocking. AI replies use credits: 10 are free, and more can be bought in the app. It is not on the App Store yet.",
  "needs": "",
  "links": [],
  "shots": [
   {
-   "src": "apps/love.png",
-   "caption": "App icon"
+   "src": "showcase/love-connection/01-overview.jpg",
+   "caption": "Personality results, both check-ins, and the chat with the AI guide (sample data)"
+  },
+  {
+   "src": "showcase/love-connection/02-check-in.jpg",
+   "caption": "Check-in: start by naming the feeling"
+  },
+  {
+   "src": "showcase/love-connection/03-shared-check-ins.jpg",
+   "caption": "The chat opens only after both people check in (sample chat)"
+  },
+  {
+   "src": "showcase/love-connection/04-ai-guide.jpg",
+   "caption": "The AI guide suggests a next step for both people (sample chat)"
   }
  ],
- "keywords": "dating couples it takes two",
- "ready": false,
+ "keywords": "loveconnect dating couples it takes two marriage communication ai ios mobile",
+ "ready": true,
  "updated": "2026-12-22"
 }
