@@ -1,4 +1,4 @@
-/* Renders a mastery item page (for example mastery/golf/) from data/modules/<name>.json.
+/* Renders a mastery item page (for example golf/) from data/modules/<name>.json.
    The page sets <main data-module="golf">. To update a page, edit its JSON file only.
    Section types: terms, stats, chart, table, bars, list, steps, text. */
 (function () {
@@ -130,7 +130,7 @@
   };
 
   fetch(url).then(function (r) { return r.json(); }).then(function (d) {
-    document.title = d.title + ' · Mastery · Austin Bradshaw';
+    document.title = d.title + ' · Austin Bradshaw';
     var hero = main.querySelector('.hero');
     hero.querySelector('.eyebrow').textContent = d.eyebrow;
     var h1 = hero.querySelector('h1'); h1.textContent = d.title; h1.appendChild(el('span', 'dot', '.'));

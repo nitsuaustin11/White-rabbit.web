@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard · Austin Bradshaw</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="top"><div class="wrap"><a class="brand" href="../">Austin Bradshaw<i>.</i></a><nav aria-label="Main"><a href="../portfolio/">Portfolio</a><a href="../services/">Services</a><a href="../resume/">Résumé</a><a href="../links/">Links</a></nav></div></header>
+<main><div class="wrap">
+<div class="hero dash-hero">
+  <div class="eyebrow">Private · Owner only</div>
+  <h1>Dashboard<span class="dot">.</span></h1>
+  <p class="lede" id="dash-lede">Sign in to see your projects and plans.</p>
+</div>
+
+<form id="signin" class="quote signin" hidden>
+  <label>Email<input type="email" name="email" autocomplete="username" required></label>
+  <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+  <button class="btn on" type="submit">Sign in</button>
+  <p class="label form-msg" id="signin-msg" role="status"></p>
+</form>
+
+<div id="dash" hidden></div>
+<div class="btns" id="signout-row" hidden><button class="btn" id="signout" type="button">Sign out</button></div>
+<p class="label" id="loading">Loading…</p>
+</div></main>
+<footer><div class="wrap"><span class="label">Austin Bradshaw · Utah</span><span class="label"><a href="../links/">Links</a></span></div></footer>
+
+<script src="../assets/dashboard.js"></script>
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
+import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut, setPersistence, browserLocalPersistence }
+  from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
+import { getFirestore, doc, getDoc } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+
+// Public client config for the WhiteRabbit Firebase project. Not a secret:
+// Firestore rules allow each account to read only its own users/{uid} data.
+const app = initializeApp({
+  apiKey: 'AIzaSyAvBwbVpC0KZf_u3dKrzMfJE6waIUEPX8c',
+  authDomain: 'whiterabbitsolutions.firebaseapp.com',
+  projectId: 'whiterabbitsolutions',
+  storageBucket: 'whiterabbitsolutions.firebasestorage.app',
+  messagingSenderId: '662905501090',
+  appId: '1:662905501090:web:5dfbf4213d9f584e82aefb',
+});
+const auth = getAuth(app);
+const db = getFirestore(app);
+const $ = (id) => document.getElementById(id);
+
+const MESSAGES = {
+  'auth/invalid-credential': 'Wrong email or password.',
+  'auth/wrong-password': 'Wrong email or password.',
+  'auth/user-not-found': 'Wrong email or password.',
+  'auth/too-many-requests': 'Too many tries. Wait a few minutes and try again.',
+  'auth/network-request-failed': 'No connection. Check the internet and try again.',
+  'auth/operation-not-allowed': 'Email sign-in is turned off for this Firebase project.',
+  'auth/unauthorized-domain': 'This website is not on the Firebase authorized-domains list yet.',
+  'auth/requests-from-referer-are-blocked': 'The Firebase API key does not allow this website yet.',
+};
+
+async function head(uid, id) {
+  const snap = await getDoc(doc(db, 'users', uid, 'data', id));
+  return snap.exists() ? snap.data() : { events: [] };
+}
+
+onAuthStateChanged(auth, async (user) => {
+  $('loading').hidden = !user;
+  $('signin').hidden = !!user;
+  $('signout-row').hidden = !user;
+  $('dash').hidden = !user;
+  if (!user) {
+    $('loading').hidden = true;
+    $('dash-lede').textContent = 'Sign in to see your projects and plans.';
+    $('dash').innerHTML = '';
+    return;
+  }
+  $('dash-lede').textContent = 'Every project, how far along it is, and what is next.';
+  try {
+    const [projects, pages] = await Promise.all([head(user.uid, 'projects'), head(user.uid, 'private-pages')]);
+    window.WRDash.render(projects, pages, $('dash'));
+  } catch (err) {
+    $('dash').innerHTML = '<p class="lede">Could not load the data: ' + (err.code || err.message) + '</p>';
+  }
+  $('loading').hidden = true;
+});
+
+$('signin').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  $('signin-msg').textContent = 'Signing in…';
+  try {
+    await setPersistence(auth, browserLocalPersistence);
+    await signInWithEmailAndPassword(auth, String(f.get('email')).trim(), String(f.get('password')));
+    $('signin-msg').textContent = '';
+    e.target.reset();
+  } catch (err) {
+    $('signin-msg').textContent = MESSAGES[err.code] || ('Sign-in failed: ' + (err.code || err.message));
+  }
+});
+$('signout').addEventListener('click', () => signOut(auth));
+</script>
+</body></html>

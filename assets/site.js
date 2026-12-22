@@ -15,7 +15,7 @@
   }
   function chip(status) { return el('span', chipClass[status] || 'chip', status); }
   function asset(path) { return new URL('../assets/' + path, script.src).href; }
-  /* Internal links are relative to the site root ("mastery/golf/"); external ones start with http. */
+  /* Internal links are relative to the site root ("golf/"); external ones start with http. */
   function setLink(a, link) {
     if (/^https?:/.test(link)) { a.href = link; a.target = '_blank'; a.rel = 'noopener'; }
     else a.href = new URL('../' + link, script.src).href;
