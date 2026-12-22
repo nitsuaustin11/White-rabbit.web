@@ -1,0 +1,36 @@
+{
+ "kind": "Discord bot · Fitness challenges",
+ "name": "FitChallenge",
+ "tagline": "Run group fitness challenges in Discord, with workouts checked by admins, live leaderboards and prize pools.",
+ "status": "Built",
+ "proof": "",
+ "next": "",
+ "problem": "Group fitness challenges run on trust. Nobody knows who really did the push-ups or the miles, and keeping score and splitting prize money is done by hand.",
+ "solution": "A Discord bot that keeps score. People send a video or a watch screenshot as proof, and two different admins must approve each workout before it counts.",
+ "who": "Friend groups, gyms and online communities that want friendly fitness competitions on Discord.",
+ "how": "Log a workout for free by typing it, like “log pushups 25”. For ranked results, send proof and two admins approve it. Every exercise earns points on one shared scale. Challenges set the dates, entry fee, player limit and how the prize pool is split.",
+ "built": "A complete bot with 21 commands, safety and privacy terms everyone accepts before joining, daily backups and a cloud setup. It passes its automated tests.",
+ "needs": "",
+ "links": [],
+ "shots": [
+  {
+   "src": "showcase/fitchallenge/01-log-and-leaderboard.jpg",
+   "caption": "Preview of real bot messages with sample data, drawn outside Discord: logging workouts by typing them, then the challenge leaderboard"
+  },
+  {
+   "src": "showcase/fitchallenge/02-admin-review.jpg",
+   "caption": "Preview of real bot messages with sample data, drawn outside Discord: a submission waiting for a second admin's approval"
+  },
+  {
+   "src": "showcase/fitchallenge/03-challenge.jpg",
+   "caption": "Preview of real bot messages with sample data, drawn outside Discord: a challenge with its dates, player limit, scoring and prize split"
+  },
+  {
+   "src": "showcase/fitchallenge/04-welcome.jpg",
+   "caption": "Preview of real bot messages with sample data, drawn outside Discord: the safety, privacy and terms screen everyone accepts first"
+  }
+ ],
+ "keywords": "discord bot fitness workout exercise pushups steps leaderboard competition gym",
+ "ready": false,
+ "updated": "2026-12-22"
+}
