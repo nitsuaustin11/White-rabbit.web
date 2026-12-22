@@ -14,6 +14,10 @@
  "links": [],
  "shots": [
   {
+   "src": "showcase/pudding/00-dream-mode.mp4",
+   "caption": "Dream mode: AI redraws the pet live in a new style while you play (loading time cut)"
+  },
+  {
    "src": "showcase/pudding/01-pip-home.jpg",
    "caption": "Pip the bunny in his room (room art made with Midjourney)"
   },

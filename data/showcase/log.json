@@ -14,8 +14,16 @@
  "links": [],
  "shots": [
   {
-   "src": "apps/log.png",
-   "caption": "App icon"
+   "src": "showcase/log/02-diet-criteria.jpg",
+   "caption": "One task opened up: every criterion with its own target and progress"
+  },
+  {
+   "src": "showcase/log/04-growth-level.jpg",
+   "caption": "Level and points earned over the last 30 days"
+  },
+  {
+   "src": "showcase/log/03-goals.jpg",
+   "caption": "A goal tracked over months, in attain and sustain phases"
   }
  ],
  "keywords": "white rabbit habits goals self-tracking data journal",

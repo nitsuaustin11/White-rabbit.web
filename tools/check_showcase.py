@@ -21,6 +21,9 @@ for s in ([sys.argv[1]] if len(sys.argv) > 1 else listed):
     for h in p.get("shots", []):
         i = R / "assets" / h["src"]
         if not i.is_file(): bad.append(f"{s}: missing image assets/{h['src']}")
+        elif i.suffix == ".mp4":
+            if i.stat().st_size > 8_000_000: bad.append(f"{s}: assets/{h['src']} is over 8 MB")
+            if not i.with_suffix(".jpg").is_file(): bad.append(f"{s}: assets/{h['src']} needs a poster .jpg with the same name")
         elif i.stat().st_size > 600_000: bad.append(f"{s}: assets/{h['src']} is over 600 KB")
         if not h.get("caption"): bad.append(f"{s}: {h['src']} has no caption")
     if "[" in json.dumps({k: v for k, v in p.items() if isinstance(v, str)}): bad.append(f"{s}: leftover [placeholder]")

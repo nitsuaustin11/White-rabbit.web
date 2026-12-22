@@ -1,0 +1,28 @@
+{
+ "kind": "Product · Golf",
+ "name": "Golf Passport",
+ "tagline": "A passport for golfers: collect a stamp from every course you play, with a short record of each round.",
+ "status": "Idea",
+ "proof": "",
+ "next": "First stamp from a partner course, September 2027",
+ "problem": "Golfers who play different courses have nothing to show for it, and courses have few low-cost ways to bring in new players.",
+ "solution": "A small passport booklet with a stamp page for each course and a short round log, stamped at partner courses.",
+ "who": "Golfers who travel or play many local courses, and people buying a gift for one. Partner courses could sell it in their pro shops.",
+ "how": "Buy the passport, play a partner course, get the course stamp at the pro shop, and log the round on the same page.",
+ "built": "A concept and a concept render. No printed copy yet.",
+ "needs": "A printed prototype, a stamp for each course, and partnership agreements with golf courses.",
+ "links": [],
+ "shots": [
+  {
+   "src": "showcase/golf-passport/01-passport-render.jpg",
+   "caption": "Concept render: the passport cover and an open page of course stamps"
+  },
+  {
+   "src": "showcase/golf-passport/02-stamp-pages-render.jpg",
+   "caption": "Concept render: stamp pages with a short round log (course names are invented)"
+  }
+ ],
+ "keywords": "golf passport course stamps travel collect keepsake gift pro shop partner courses data-driven golf",
+ "ready": false,
+ "updated": "2026-12-22"
+}
