@@ -2,14 +2,14 @@
  "kind": "App · Self-data tracking",
  "name": "Log",
  "tagline": "Track anything about yourself, and see whether your days match your goals.",
- "status": "Live",
- "proof": "I use it every day",
+ "status": "Built",
+ "proof": "",
  "next": "",
  "problem": "People set goals, but can’t see whether what they do each day is moving them closer.",
  "solution": "One place to record any kind of data, set goals and daily tasks, and see whether the two line up.",
- "who": "",
- "how": "",
- "built": "A live app that also connects to Claude, so entries can be made by talking.",
+ "who": "Anyone who already tracks things about themselves — training, sleep, reading, time spent — and wants to know whether those numbers add up to the goals they set.",
+ "how": "You record whatever you want to measure. You say what a good day and a good week look like. Every day is scored against that, goals follow the trend over weeks, and entries can be added by talking to an AI assistant instead of filling in forms.",
+ "built": "An iOS build in TestFlight and a web version, both used daily by the author. Records data, scores days and weeks against set targets, tracks goals over time, and takes entries from an AI assistant.",
  "needs": "",
  "links": [],
  "shots": [
@@ -18,7 +18,7 @@
    "caption": "App icon"
   }
  ],
- "keywords": "white rabbit habits health",
+ "keywords": "white rabbit habits goals self-tracking data journal",
  "ready": false,
  "updated": "2026-12-22"
 }
